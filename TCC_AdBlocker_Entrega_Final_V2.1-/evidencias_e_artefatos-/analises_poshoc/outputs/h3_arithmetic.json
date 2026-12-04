@@ -1,0 +1,148 @@
+{
+  "h3_criteria": {
+    "element_p95_limit_ms": 10.0,
+    "page_median_overhead_limit_ms": 200.0
+  },
+  "pure_arithmetic_200ms_budget": {
+    "theoretical_h3_ceiling_10_0ms": {
+      "ms_per_elem": 10.0,
+      "exact_200_div_ms": 20.0,
+      "first_integer_n_exceeding_200ms": 21,
+      "cost_at_first_exceed_ms": 210.0
+    },
+    "empirical_strategy_a_p95_scale100_3_20ms": {
+      "ms_per_elem": 3.2,
+      "exact_200_div_ms": 62.5,
+      "first_integer_n_exceeding_200ms": 63,
+      "cost_at_first_exceed_ms": 201.6
+    },
+    "empirical_strategy_a_p95_scale1300_2_90ms": {
+      "ms_per_elem": 2.9,
+      "exact_200_div_ms": 68.97,
+      "first_integer_n_exceeding_200ms": 69,
+      "cost_at_first_exceed_ms": 200.1
+    },
+    "empirical_strategy_a_p95_live_pooled_3_70ms": {
+      "ms_per_elem": 3.7,
+      "exact_200_div_ms": 54.05,
+      "first_integer_n_exceeding_200ms": 55,
+      "cost_at_first_exceed_ms": 203.5
+    },
+    "empirical_strategy_a_p95_terra_4_04ms": {
+      "ms_per_elem": 4.04,
+      "exact_200_div_ms": 49.5,
+      "first_integer_n_exceeding_200ms": 50,
+      "cost_at_first_exceed_ms": 202.0
+    },
+    "empirical_strategy_a_mean_scale100_2_288ms": {
+      "ms_per_elem": 2.2882,
+      "exact_200_div_ms": 87.4,
+      "first_integer_n_exceeding_200ms": 88,
+      "cost_at_first_exceed_ms": 201.36
+    },
+    "empirical_strategy_a_mean_scale1300_2_124ms": {
+      "ms_per_elem": 2.1242,
+      "exact_200_div_ms": 94.15,
+      "first_integer_n_exceeding_200ms": 95,
+      "cost_at_first_exceed_ms": 201.8
+    },
+    "empirical_strategy_a_mean_live_2_448ms": {
+      "ms_per_elem": 2.4478,
+      "exact_200_div_ms": 81.71,
+      "first_integer_n_exceeding_200ms": 82,
+      "cost_at_first_exceed_ms": 200.72
+    },
+    "empirical_strategy_b_p95_live_pooled_13_53ms": {
+      "ms_per_elem": 13.53,
+      "exact_200_div_ms": 14.78,
+      "first_integer_n_exceeding_200ms": 15,
+      "cost_at_first_exceed_ms": 202.95
+    }
+  },
+  "empirical_ols_scaling_100_to_1300": {
+    "strategy_a_overhead_ms": {
+      "intercept_ms": 106.2,
+      "slope_ms_per_candidate": 2.1497,
+      "projected_n_crossing_200ms": 43.6,
+      "first_integer_n_exceeding_200ms": 44
+    },
+    "strategy_a_scan_total_ms": {
+      "intercept_ms": 86.0,
+      "slope_ms_per_candidate": 2.1291,
+      "projected_n_crossing_200ms": 53.5,
+      "first_integer_n_exceeding_200ms": 54
+    },
+    "strategy_b_overhead_ms": {
+      "intercept_ms": 101.31,
+      "slope_ms_per_candidate": 2.5773,
+      "projected_n_crossing_200ms": 38.3,
+      "first_integer_n_exceeding_200ms": 39
+    },
+    "strategy_b_scan_total_ms": {
+      "intercept_ms": 72.96,
+      "slope_ms_per_candidate": 2.5486,
+      "projected_n_crossing_200ms": 49.8,
+      "first_integer_n_exceeding_200ms": 50
+    }
+  },
+  "observed_scales": [
+    {
+      "n_candidates": 100,
+      "a_scan_median_ms": 291.4,
+      "a_overhead_median_ms": 318.5167,
+      "a_elem_mean_ms": 2.2882,
+      "a_elem_p95_ms": 3.2,
+      "b_scan_median_ms": 317.3,
+      "b_overhead_median_ms": 353.359,
+      "b_elem_mean_ms": 2.2272,
+      "b_elem_p95_ms": 2.62
+    },
+    {
+      "n_candidates": 300,
+      "a_scan_median_ms": 731.5,
+      "a_overhead_median_ms": 754.8541,
+      "a_elem_mean_ms": 2.1748,
+      "a_elem_p95_ms": 3.0,
+      "b_scan_median_ms": 839.75,
+      "b_overhead_median_ms": 876.4333,
+      "b_elem_mean_ms": 2.1829,
+      "b_elem_p95_ms": 2.495
+    },
+    {
+      "n_candidates": 800,
+      "a_scan_median_ms": 1793.7,
+      "a_overhead_median_ms": 1824.7887,
+      "a_elem_mean_ms": 2.2203,
+      "a_elem_p95_ms": 2.9,
+      "b_scan_median_ms": 2132.75,
+      "b_overhead_median_ms": 2172.9906,
+      "b_elem_mean_ms": 2.2541,
+      "b_elem_p95_ms": 2.63
+    },
+    {
+      "n_candidates": 1300,
+      "a_scan_median_ms": 2850.05,
+      "a_overhead_median_ms": 2900.816,
+      "a_elem_mean_ms": 2.1242,
+      "a_elem_p95_ms": 2.9,
+      "b_scan_median_ms": 3373.65,
+      "b_overhead_median_ms": 3445.8025,
+      "b_elem_mean_ms": 2.1839,
+      "b_elem_p95_ms": 2.565
+    }
+  ],
+  "live_portals_candidate_counts": {
+    "ge.globo.com": 460,
+    "uol.com.br": 313,
+    "gazetaesportiva.com": 331,
+    "terra.com.br": 439,
+    "lance.com.br": 172
+  },
+  "live_portals_candidate_mean_per_run": {
+    "ge.globo.com": 460.3,
+    "uol.com.br": 313.0,
+    "gazetaesportiva.com": 331.2,
+    "terra.com.br": 438.8,
+    "lance.com.br": 171.8
+  }
+}

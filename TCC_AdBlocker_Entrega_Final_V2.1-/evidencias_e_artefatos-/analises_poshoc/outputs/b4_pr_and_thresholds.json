@@ -1,0 +1,1580 @@
+{
+  "chance_baselines": {
+    "sample_300_prevalence": 0.38333333333333336,
+    "random_stratum_100_prevalence": 0.4,
+    "neutral_triage_200_prevalence": 0.375,
+    "horvitz_thompson_pool_prevalence": 0.3681660759492858,
+    "dev_weak_prevalence": 0.0199272558427488
+  },
+  "pr_auc_with_family_bootstrap_1000": {
+    "global_300": {
+      "estimate": 0.7430514100671409,
+      "mean": 0.7124293380950264,
+      "low": 0.3972064180271339,
+      "high": 0.8662300852728113,
+      "valid_replicates": 1000,
+      "n_boot": 1000,
+      "n_families": 17,
+      "gain_over_chance": 0.35971807673380757
+    },
+    "random_stratum_100": {
+      "estimate": 0.7000356851182461,
+      "mean": 0.6868174620659665,
+      "low": 0.3954846122180366,
+      "high": 0.8606218181581184,
+      "valid_replicates": 1000,
+      "n_boot": 1000,
+      "n_families": 16,
+      "gain_over_chance": 0.3000356851182461
+    },
+    "neutral_triage_200": {
+      "estimate": 0.7643454032311379,
+      "mean": 0.7222830546481979,
+      "low": 0.38054900634363265,
+      "high": 0.9088451508743094,
+      "valid_replicates": 1000,
+      "n_boot": 1000,
+      "n_families": 16,
+      "gain_over_chance": 0.38934540323113787
+    }
+  },
+  "baselines_comparison": {
+    "B2": {
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 7,
+      "fp": 1,
+      "tn": 184,
+      "fn": 108,
+      "precision_defined": true,
+      "precision": 0.875,
+      "precision_wilson_ci95": [
+        0.5291118177871466,
+        0.9775825085499432
+      ],
+      "recall": 0.06086956521739131,
+      "f1": 0.11382113821138212,
+      "fpr": 0.005405405405405406,
+      "pr_auc": null,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.875,
+          "low": 0.5675000000000022,
+          "high": 1.0,
+          "valid_replicates": 988
+        },
+        "recall": {
+          "estimate": 0.06086956521739131,
+          "low": 0.017857142857142856,
+          "high": 0.12123059866962305,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.11382113821138211,
+          "low": 0.034482758620689655,
+          "high": 0.21490953763681034,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.005405405405405406,
+          "low": 0.0,
+          "high": 0.01714906832298136,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 336.18003158457134,
+        "weighted_fp": 7.615015790193093,
+        "weighted_fn": 2067.071357975021,
+        "weighted_tn": 4116.762147506439,
+        "precision": 0.9778501294642209,
+        "recall": 0.1398855038823791,
+        "f1": 0.2447574435325097,
+        "fpr": 0.00184634321467011,
+        "estimated_prevalence": 0.36816607594928596
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.9778501294642209,
+          "low": 0.6825893153606005,
+          "high": 1.0,
+          "valid_replicates": 988
+        },
+        "recall": {
+          "estimate": 0.13988550388237914,
+          "low": 0.006888784887168502,
+          "high": 0.2674671243571832,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.2447574435325097,
+          "low": 0.013590328042304823,
+          "high": 0.42120473340713155,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0018463432146701105,
+          "low": 0.0,
+          "high": 0.005183576013529007,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.3681660759492859,
+          "low": 0.19368728563690346,
+          "high": 0.5562352343127548,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    "B5": {
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 24,
+      "fp": 2,
+      "tn": 183,
+      "fn": 91,
+      "precision_defined": true,
+      "precision": 0.9230769230769231,
+      "precision_wilson_ci95": [
+        0.7585844622837096,
+        0.9786449115277239
+      ],
+      "recall": 0.20869565217391303,
+      "f1": 0.3404255319148936,
+      "fpr": 0.010810810810810811,
+      "pr_auc": null,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.9230769230769231,
+          "low": 0.5,
+          "high": 1.0,
+          "valid_replicates": 989
+        },
+        "recall": {
+          "estimate": 0.20869565217391303,
+          "low": 0.02408921399885256,
+          "high": 0.3448923425611138,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.3404255319148936,
+          "low": 0.0459639498432602,
+          "high": 0.5042072581244887,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.010810810810810811,
+          "low": 0.0,
+          "high": 0.02631578947368421,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 182.76037896463424,
+        "weighted_fp": 15.230031580386186,
+        "weighted_fn": 2220.491010594957,
+        "weighted_tn": 4109.147131716245,
+        "precision": 0.923076923076923,
+        "recall": 0.07604713337880398,
+        "f1": 0.14051779343026422,
+        "fpr": 0.003692686429340221,
+        "estimated_prevalence": 0.3681660759492858
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.923076923076923,
+          "low": 0.5,
+          "high": 1.0,
+          "valid_replicates": 989
+        },
+        "recall": {
+          "estimate": 0.07604713337880398,
+          "low": 0.00784783497947692,
+          "high": 0.14095366564079234,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.14051779343026422,
+          "low": 0.015492072823671892,
+          "high": 0.24406345841443322,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.003692686429340221,
+          "low": 0.0,
+          "high": 0.013255505743343849,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.3681660759492859,
+          "low": 0.19368728563690346,
+          "high": 0.5562352343127548,
+          "valid_replicates": 1000
+        }
+      }
+    }
+  },
+  "b4_alternative_thresholds": [
+    {
+      "id": "frozen_0_999978",
+      "threshold": 0.999978,
+      "description": "Limiar congelado oficial V2 (0 disparos)",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 0,
+      "fp": 0,
+      "tn": 185,
+      "fn": 115,
+      "precision_defined": false,
+      "precision": null,
+      "precision_wilson_ci95": [
+        null,
+        null
+      ],
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null,
+          "valid_replicates": 0
+        },
+        "recall": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 0.0,
+        "weighted_fp": 0.0,
+        "weighted_fn": 2403.251389559591,
+        "weighted_tn": 4124.377163296631,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "estimated_prevalence": 0.3681660759492858
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null,
+          "valid_replicates": 0
+        },
+        "recall": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.36816607594928596,
+          "low": 0.19368728563690346,
+          "high": 0.5562352343127548,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "match_B2_budget_k8",
+      "threshold": 0.9889332758973448,
+      "description": "Ponto equivalente ao orcamento de B2 (top-8 disparos de B4)",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 8,
+      "fp": 0,
+      "tn": 185,
+      "fn": 107,
+      "precision_defined": true,
+      "precision": 1.0,
+      "precision_wilson_ci95": [
+        0.6755924351161198,
+        1.0
+      ],
+      "recall": 0.06956521739130435,
+      "f1": 0.13008130081300812,
+      "fpr": 0.0,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.06956521739130435,
+          "low": 0.013157894736842105,
+          "high": 0.125,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.13008130081300814,
+          "low": 0.025974025974025976,
+          "high": 0.2222222222222222,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 174.07009474283262,
+        "weighted_fp": 0.0,
+        "weighted_fn": 2229.181294816759,
+        "weighted_tn": 4124.377163296631,
+        "precision": 1.0,
+        "recall": 0.07243108045169253,
+        "f1": 0.13507829411505975,
+        "fpr": 0.0,
+        "estimated_prevalence": 0.3681660759492859
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.07243108045169253,
+          "low": 0.004795124554577869,
+          "high": 0.1865969419866748,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.13507829411505975,
+          "low": 0.009544479674492066,
+          "high": 0.31450768831289294,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.36816607594928596,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "match_B2_recall_7tp",
+      "threshold": 0.9931468269757794,
+      "description": "Ponto equivalente a revocacao de B2 (7 TP)",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 7,
+      "fp": 0,
+      "tn": 185,
+      "fn": 108,
+      "precision_defined": true,
+      "precision": 1.0,
+      "precision_wilson_ci95": [
+        0.6456695649333126,
+        1.0
+      ],
+      "recall": 0.06086956521739131,
+      "f1": 0.11475409836065573,
+      "fpr": 0.0,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.06086956521739131,
+          "low": 0.013157894736842105,
+          "high": 0.10870103314679293,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.11475409836065574,
+          "low": 0.025974025974025976,
+          "high": 0.19608718487394958,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 166.45507895263955,
+        "weighted_fp": 0.0,
+        "weighted_fn": 2236.796310606952,
+        "weighted_tn": 4124.377163296631,
+        "precision": 1.0,
+        "recall": 0.06926244989424236,
+        "f1": 0.1295518231302201,
+        "fpr": 0.0,
+        "estimated_prevalence": 0.3681660759492859
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.06926244989424235,
+          "low": 0.004795124554577869,
+          "high": 0.1846367237092503,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.1295518231302201,
+          "low": 0.009544479674492066,
+          "high": 0.3117187229604302,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.368166075949286,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "thr_0_98",
+      "threshold": 0.98,
+      "description": "Limiar exploratorio 0,98",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 10,
+      "fp": 0,
+      "tn": 185,
+      "fn": 105,
+      "precision_defined": true,
+      "precision": 1.0,
+      "precision_wilson_ci95": [
+        0.7224672001371109,
+        1.0
+      ],
+      "recall": 0.08695652173913043,
+      "f1": 0.16,
+      "fpr": 0.0,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.08695652173913043,
+          "low": 0.030303030303030304,
+          "high": 0.125985906173493,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.16,
+          "low": 0.058823529411764705,
+          "high": 0.22377883310719132,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 189.30012632321882,
+        "weighted_fp": 0.0,
+        "weighted_fn": 2213.951263236373,
+        "weighted_tn": 4124.377163296631,
+        "precision": 1.0,
+        "recall": 0.07876834156659283,
+        "f1": 0.14603383976249257,
+        "fpr": 0.0,
+        "estimated_prevalence": 0.36816607594928596
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.07876834156659283,
+          "low": 0.009941875942015932,
+          "high": 0.18739111217952698,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.1460338397624926,
+          "low": 0.01968801604948642,
+          "high": 0.31563502543904726,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.368166075949286,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "thr_0_95",
+      "threshold": 0.95,
+      "description": "Limiar exploratorio 0,95",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 13,
+      "fp": 0,
+      "tn": 185,
+      "fn": 102,
+      "precision_defined": true,
+      "precision": 1.0,
+      "precision_wilson_ci95": [
+        0.7719046276458016,
+        0.9999999999999999
+      ],
+      "recall": 0.11304347826086956,
+      "f1": 0.203125,
+      "fpr": 0.0,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.11304347826086956,
+          "low": 0.05168103448275866,
+          "high": 0.13934426229508196,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.203125,
+          "low": 0.09828259172521475,
+          "high": 0.2446043165467626,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 212.1451736937981,
+        "weighted_fp": 0.0,
+        "weighted_fn": 2191.1062158657933,
+        "weighted_tn": 4124.377163296631,
+        "precision": 1.0,
+        "recall": 0.08827423323894337,
+        "f1": 0.16222792113017293,
+        "fpr": 0.0,
+        "estimated_prevalence": 0.3681660759492858
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.08827423323894334,
+          "low": 0.015370156360135317,
+          "high": 0.19225956835795216,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.1622279211301729,
+          "low": 0.03027498123448718,
+          "high": 0.3225128692132742,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.36816607594928596,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "match_B5_budget_k26",
+      "threshold": 0.7498525560958073,
+      "description": "Ponto equivalente ao orcamento de B5 (top-26 disparos de B4)",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 25,
+      "fp": 1,
+      "tn": 184,
+      "fn": 90,
+      "precision_defined": true,
+      "precision": 0.9615384615384616,
+      "precision_wilson_ci95": [
+        0.8110722109696525,
+        0.9931780150064565
+      ],
+      "recall": 0.21739130434782608,
+      "f1": 0.3546099290780142,
+      "fpr": 0.005405405405405406,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.9615384615384616,
+          "low": 0.9411764705882353,
+          "high": 1.0,
+          "valid_replicates": 997
+        },
+        "recall": {
+          "estimate": 0.21739130434782608,
+          "low": 0.07136699507389167,
+          "high": 0.3005789212383418,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.3546099290780142,
+          "low": 0.133225806451613,
+          "high": 0.4558139534883721,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.005405405405405406,
+          "low": 0.0,
+          "high": 0.020141076564854123,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 303.5253631761152,
+        "weighted_fp": 64.19000000083703,
+        "weighted_fn": 2099.7260263834764,
+        "weighted_tn": 4060.1871632957937,
+        "precision": 0.8254356319348358,
+        "recall": 0.12629779992834533,
+        "f1": 0.2190754276473079,
+        "fpr": 0.015563562074795728,
+        "estimated_prevalence": 0.3681660759492859
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.8254356319348358,
+          "low": 0.6549485952497164,
+          "high": 1.0,
+          "valid_replicates": 997
+        },
+        "recall": {
+          "estimate": 0.1262977999283453,
+          "low": 0.022177478854300648,
+          "high": 0.210204207359395,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.21907542764730784,
+          "low": 0.04339261438171483,
+          "high": 0.3432765884948169,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.015563562074795728,
+          "low": 0.0,
+          "high": 0.058503574120558635,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.368166075949286,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "match_B5_recall_24tp",
+      "threshold": 0.7498525560958073,
+      "description": "Ponto equivalente a revocacao de B5 (24 TP)",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 25,
+      "fp": 1,
+      "tn": 184,
+      "fn": 90,
+      "precision_defined": true,
+      "precision": 0.9615384615384616,
+      "precision_wilson_ci95": [
+        0.8110722109696525,
+        0.9931780150064565
+      ],
+      "recall": 0.21739130434782608,
+      "f1": 0.3546099290780142,
+      "fpr": 0.005405405405405406,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.9615384615384616,
+          "low": 0.9411764705882353,
+          "high": 1.0,
+          "valid_replicates": 997
+        },
+        "recall": {
+          "estimate": 0.21739130434782608,
+          "low": 0.07136699507389167,
+          "high": 0.3005789212383418,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.3546099290780142,
+          "low": 0.133225806451613,
+          "high": 0.4558139534883721,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.005405405405405406,
+          "low": 0.0,
+          "high": 0.020141076564854123,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 303.5253631761152,
+        "weighted_fp": 64.19000000083703,
+        "weighted_fn": 2099.7260263834764,
+        "weighted_tn": 4060.1871632957937,
+        "precision": 0.8254356319348358,
+        "recall": 0.12629779992834533,
+        "f1": 0.2190754276473079,
+        "fpr": 0.015563562074795728,
+        "estimated_prevalence": 0.3681660759492859
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.8254356319348358,
+          "low": 0.6549485952497164,
+          "high": 1.0,
+          "valid_replicates": 997
+        },
+        "recall": {
+          "estimate": 0.1262977999283453,
+          "low": 0.022177478854300648,
+          "high": 0.210204207359395,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.21907542764730784,
+          "low": 0.04339261438171483,
+          "high": 0.3432765884948169,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.015563562074795728,
+          "low": 0.0,
+          "high": 0.058503574120558635,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.368166075949286,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "thr_0_90",
+      "threshold": 0.9,
+      "description": "Limiar exploratorio 0,90",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 15,
+      "fp": 1,
+      "tn": 184,
+      "fn": 100,
+      "precision_defined": true,
+      "precision": 0.9375,
+      "precision_wilson_ci95": [
+        0.7167126242970108,
+        0.9888806552353575
+      ],
+      "recall": 0.13043478260869565,
+      "f1": 0.22900763358778628,
+      "fpr": 0.005405405405405406,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.9375,
+          "low": 0.875,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.13043478260869565,
+          "low": 0.05168103448275866,
+          "high": 0.15847454287515764,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.22900763358778625,
+          "low": 0.09828259172521475,
+          "high": 0.2702758085954807,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.005405405405405406,
+          "low": 0.0,
+          "high": 0.020141076564854123,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 227.3752052741843,
+        "weighted_fp": 64.19000000083703,
+        "weighted_fn": 2175.876184285407,
+        "weighted_tn": 4060.1871632957937,
+        "precision": 0.7798434146478854,
+        "recall": 0.09461149435384371,
+        "f1": 0.1687500408821988,
+        "fpr": 0.015563562074795728,
+        "estimated_prevalence": 0.3681660759492858
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.7798434146478855,
+          "low": 0.4536793938905935,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.09461149435384368,
+          "low": 0.015370156360135317,
+          "high": 0.19377286446737468,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.16875004088219875,
+          "low": 0.03027498123448718,
+          "high": 0.32417452802922087,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.015563562074795728,
+          "low": 0.0,
+          "high": 0.058503574120558635,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.36816607594928596,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "thr_0_80",
+      "threshold": 0.8,
+      "description": "Limiar exploratorio 0,80",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 22,
+      "fp": 1,
+      "tn": 184,
+      "fn": 93,
+      "precision_defined": true,
+      "precision": 0.9565217391304348,
+      "precision_wilson_ci95": [
+        0.7900884492974114,
+        0.9922833338565469
+      ],
+      "recall": 0.19130434782608696,
+      "f1": 0.31884057971014496,
+      "fpr": 0.005405405405405406,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.9565217391304348,
+          "low": 0.9333333333333333,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.19130434782608696,
+          "low": 0.05168103448275866,
+          "high": 0.27485745614035084,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.3188405797101449,
+          "low": 0.09828259172521475,
+          "high": 0.4251262377860843,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.005405405405405406,
+          "low": 0.0,
+          "high": 0.020141076564854123,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 280.6803158055358,
+        "weighted_fp": 64.19000000083703,
+        "weighted_fn": 2122.5710737540558,
+        "weighted_tn": 4060.1871632957937,
+        "precision": 0.8138720641968025,
+        "recall": 0.1167919082559948,
+        "f1": 0.20427065894314742,
+        "fpr": 0.015563562074795728,
+        "estimated_prevalence": 0.3681660759492859
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.8138720641968026,
+          "low": 0.6241808142803437,
+          "high": 1.0,
+          "valid_replicates": 984
+        },
+        "recall": {
+          "estimate": 0.11679190825599482,
+          "low": 0.015370156360135317,
+          "high": 0.1977244848186921,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.20427065894314747,
+          "low": 0.03027498123448718,
+          "high": 0.3284747133908769,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.015563562074795728,
+          "low": 0.0,
+          "high": 0.058503574120558635,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.368166075949286,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "thr_0_50",
+      "threshold": 0.5,
+      "description": "Limiar canonico 0,50",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 30,
+      "fp": 1,
+      "tn": 184,
+      "fn": 85,
+      "precision_defined": true,
+      "precision": 0.967741935483871,
+      "precision_wilson_ci95": [
+        0.838058948352751,
+        0.9942827784745831
+      ],
+      "recall": 0.2608695652173913,
+      "f1": 0.410958904109589,
+      "fpr": 0.005405405405405406,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.967741935483871,
+          "low": 0.9444444444444444,
+          "high": 1.0,
+          "valid_replicates": 997
+        },
+        "recall": {
+          "estimate": 0.2608695652173913,
+          "low": 0.08607875116495818,
+          "high": 0.3391113016790034,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.410958904109589,
+          "low": 0.15851190476190496,
+          "high": 0.5019312589900825,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.005405405405405406,
+          "low": 0.0,
+          "high": 0.020141076564854123,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 341.60044212708056,
+        "weighted_fp": 64.19000000083703,
+        "weighted_fn": 2061.6509474325117,
+        "weighted_tn": 4060.1871632957937,
+        "precision": 0.8418149041060894,
+        "recall": 0.14214095271559607,
+        "f1": 0.24321491995857303,
+        "fpr": 0.015563562074795728,
+        "estimated_prevalence": 0.36816607594928596
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.8418149041060895,
+          "low": 0.6685175913674586,
+          "high": 1.0,
+          "valid_replicates": 997
+        },
+        "recall": {
+          "estimate": 0.14214095271559612,
+          "low": 0.027261424970993913,
+          "high": 0.23613914052502383,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.24321491995857317,
+          "low": 0.05307592342622479,
+          "high": 0.37690166127207625,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.015563562074795728,
+          "low": 0.0,
+          "high": 0.058503574120558635,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.3681660759492861,
+          "low": 0.19368728563690354,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "max_f1_oracle_descriptive",
+      "threshold": 0.010981389013545256,
+      "description": "Maximo F1 descritivo na amostra (nao selecionavel)",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 63,
+      "fp": 11,
+      "tn": 174,
+      "fn": 52,
+      "precision_defined": true,
+      "precision": 0.8513513513513513,
+      "precision_wilson_ci95": [
+        0.7531050748280741,
+        0.914919404515006
+      ],
+      "recall": 0.5478260869565217,
+      "f1": 0.6666666666666666,
+      "fpr": 0.05945945945945946,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.8513513513513513,
+          "low": 0.5714285714285714,
+          "high": 0.9393939393939394,
+          "valid_replicates": 1000
+        },
+        "recall": {
+          "estimate": 0.5478260869565217,
+          "low": 0.2409582775546631,
+          "high": 0.6936689990873136,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.6666666666666666,
+          "low": 0.3427762803234502,
+          "high": 0.7796961187443586,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.05945945945945946,
+          "low": 0.015145861601085487,
+          "high": 0.12,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 1045.4958368886046,
+        "weighted_fp": 366.6400947453437,
+        "weighted_fn": 1357.7555526709882,
+        "weighted_tn": 3757.7370685512883,
+        "precision": 0.7403648710212243,
+        "recall": 0.43503390507981626,
+        "f1": 0.548041783900225,
+        "fpr": 0.08889586966199928,
+        "estimated_prevalence": 0.3681660759492861
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.7403648710212242,
+          "low": 0.369229518069118,
+          "high": 0.9744370421493481,
+          "valid_replicates": 1000
+        },
+        "recall": {
+          "estimate": 0.43503390507981626,
+          "low": 0.1686221718750353,
+          "high": 0.6517176263786696,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.548041783900225,
+          "low": 0.23981148925930917,
+          "high": 0.7431615813027623,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.08889586966199928,
+          "low": 0.005899258930852033,
+          "high": 0.17908899013369062,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.3681660759492859,
+          "low": 0.1936872856369035,
+          "high": 0.5562352343127548,
+          "valid_replicates": 1000
+        }
+      }
+    },
+    {
+      "id": "thr_0_20",
+      "threshold": 0.2,
+      "description": "Limiar exploratorio 0,20",
+      "n": 300,
+      "positives": 115,
+      "negatives": 185,
+      "prevalence": 0.38333333333333336,
+      "tp": 41,
+      "fp": 2,
+      "tn": 183,
+      "fn": 74,
+      "precision_defined": true,
+      "precision": 0.9534883720930233,
+      "precision_wilson_ci95": [
+        0.8454450199593603,
+        0.9871507399056197
+      ],
+      "recall": 0.3565217391304348,
+      "f1": 0.5189873417721519,
+      "fpr": 0.010810810810810811,
+      "pr_auc": 0.7430514100671409,
+      "cluster_bootstrap_unweighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": false,
+        "precision": {
+          "estimate": 0.9534883720930233,
+          "low": 0.7855158730158732,
+          "high": 1.0,
+          "valid_replicates": 1000
+        },
+        "recall": {
+          "estimate": 0.3565217391304348,
+          "low": 0.12067241379310346,
+          "high": 0.4682216401734104,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.5189873417721519,
+          "low": 0.2120813397129187,
+          "high": 0.6290001188662323,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.010810810810810811,
+          "low": 0.0,
+          "high": 0.028871268656716395,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.38333333333333336,
+          "low": 0.18927640156453723,
+          "high": 0.5774725073313782,
+          "valid_replicates": 1000
+        }
+      },
+      "horvitz_thompson": {
+        "n_sample": 300,
+        "estimated_population_total": 6527.628552856224,
+        "kish_effective_sample_size": 132.29853907670318,
+        "weighted_tp": 481.9406000298486,
+        "weighted_fp": 71.80501579103013,
+        "weighted_fn": 1921.3107895297435,
+        "weighted_tn": 4052.5721475056007,
+        "precision": 0.870328515947552,
+        "recall": 0.20053690684359352,
+        "f1": 0.3259662415301217,
+        "fpr": 0.01740990528946584,
+        "estimated_prevalence": 0.36816607594928596
+      },
+      "cluster_bootstrap_weighted": {
+        "n_families": 17,
+        "n_boot": 1000,
+        "confidence": 0.95,
+        "weighted": true,
+        "precision": {
+          "estimate": 0.870328515947552,
+          "low": 0.7288754658247282,
+          "high": 1.0,
+          "valid_replicates": 1000
+        },
+        "recall": {
+          "estimate": 0.20053690684359357,
+          "low": 0.07189066397680356,
+          "high": 0.29584190088835693,
+          "valid_replicates": 1000
+        },
+        "f1": {
+          "estimate": 0.3259662415301218,
+          "low": 0.1333016649421199,
+          "high": 0.4526910617880241,
+          "valid_replicates": 1000
+        },
+        "fpr": {
+          "estimate": 0.01740990528946584,
+          "low": 0.0,
+          "high": 0.059786390497641444,
+          "valid_replicates": 1000
+        },
+        "prevalence": {
+          "estimate": 0.368166075949286,
+          "low": 0.19368728563690354,
+          "high": 0.5562352343127549,
+          "valid_replicates": 1000
+        }
+      }
+    }
+  ],
+  "tie_notes": {
+    "match_B5_budget_k26_vs_match_B5_recall_24tp": {
+      "thr_k26": 0.7498525560958073,
+      "thr_rec_b5_24tp": 0.7498525560958073,
+      "exact_tie": true,
+      "tied_item_ids": [
+        "V2_070",
+        "V2_183"
+      ],
+      "tied_item_labels": [
+        1,
+        1
+      ]
+    }
+  }
+}

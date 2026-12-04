@@ -1,7 +1,0 @@
-{
-  "locked_at_utc": "2026-11-21T18:14:11.380778+00:00",
-  "evaluated_at_utc": "2026-11-21T18:14:11.380778+00:00",
-  "model_sha256": "9dc91b240a6b60bb05c9658acc0cae1ab1b358114b572766ec9a18bc319135b6",
-  "consensus_sha256": "da4bb01bcb288ffa987e6795c21ee1fda04122e2734c231f42059b9031da50d9",
-  "eval_json": "results\\v2\\eval_gold_v2.json"
-}

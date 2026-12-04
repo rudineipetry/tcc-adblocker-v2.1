@@ -1,0 +1,39 @@
+{
+  "task": "T13",
+  "changes": [
+    "Removed default_model.json bundle from extension/src/options.js; reads lightweight dist/model_meta.json (148 bytes)",
+    "Changed extension/src/service_worker.js to lazily fetch(chrome.runtime.getURL('model.json')) only on first Strategy B CLASSIFY_BATCH request",
+    "Kept Strategy A model bundled in content.js with feature_mode support (M3)"
+  ],
+  "before_bytes": {
+    "content.js": 1103852,
+    "options.js": 1085831,
+    "service_worker.js": 1090796,
+    "manifest.json": 935,
+    "options.html": 1814,
+    "rules/ruleset_betting.json": 136896,
+    "total_dist": 3420124
+  },
+  "after_bytes": {
+    "content.js": 1103852,
+    "options.js": 2614,
+    "service_worker.js": 8128,
+    "model.json": 1027708,
+    "model_meta.json": 148,
+    "manifest.json": 935,
+    "options.html": 1826,
+    "rules/ruleset_betting.json": 136896,
+    "total_dist": 2282107
+  },
+  "reductions": {
+    "options_js_pct": 99.76,
+    "service_worker_js_pct": 99.25,
+    "total_dist_pct": 33.27,
+    "cold_bundle_sw_plus_options_saved_bytes": 2165885
+  },
+  "verification": {
+    "vitest": "9/9 passed",
+    "pytest_parity": "3/3 passed (157 V2 vectors + 2 V1 parametrized)",
+    "e2e_chromium": "passed (DNR + Strategy A observe/hide + options model_meta + Strategy B lazy fetch + MutationObserver)"
+  }
+}

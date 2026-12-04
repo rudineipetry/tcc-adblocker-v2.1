@@ -1,0 +1,826 @@
+{
+  "seed": 42,
+  "corpus_file": "crawl_v2.jsonl.gz",
+  "jaccard_threshold": 0.5,
+  "max_token_domain_freq": 3,
+  "total_domains": 83,
+  "total_families": 76,
+  "total_elements": 32263,
+  "total_weak_positives": 826,
+  "template_edges": [
+    {
+      "domain_a": "flashscore.com.br",
+      "domain_b": "flashscore.pt",
+      "jaccard": 0.9333,
+      "shared_rare_tokens": 56,
+      "union_rare_tokens": 60
+    },
+    {
+      "domain_a": "g1.globo.com",
+      "domain_b": "ge.globo.com",
+      "jaccard": 0.5102,
+      "shared_rare_tokens": 25,
+      "union_rare_tokens": 49
+    }
+  ],
+  "relaxations_applied": [],
+  "dev_families": [
+    "fam_abola.pt",
+    "fam_academiadasapostas",
+    "fam_aposta.pt",
+    "fam_aposta10.com",
+    "fam_apostaganha.com",
+    "fam_apostalegal",
+    "fam_apostaslegais.com.br",
+    "fam_apostasonline.pt",
+    "fam_bolavip",
+    "fam_campograndenews.com.br",
+    "fam_canaltech.com.br",
+    "fam_clubedaposta.com",
+    "fam_cnnbrasil.com.br",
+    "fam_codigosbonus.com",
+    "fam_correiobraziliense.com.br",
+    "fam_correiodoestado.com.br",
+    "fam_diariodonordeste.verdesmares.com.br",
+    "fam_dn.pt",
+    "fam_douradosnews.com.br",
+    "fam_em.com.br",
+    "fam_espn.com.br",
+    "fam_esportelandia.com.br",
+    "fam_flashscore",
+    "fam_footballpredictions.net",
+    "fam_futebol.com",
+    "fam_futebol365.pt",
+    "fam_globo",
+    "fam_itatiaia.com.br",
+    "fam_kabum.com.br",
+    "fam_lance.com.br",
+    "fam_legalbet.pt",
+    "fam_livescore.com",
+    "fam_medialivre",
+    "fam_metropoles.com",
+    "fam_meutimao.com.br",
+    "fam_moneytimes.com.br",
+    "fam_netvasco.com.br",
+    "fam_nsctotal.com.br",
+    "fam_nubank.com.br",
+    "fam_oddsscanner.com",
+    "fam_olhardigital.com.br",
+    "fam_opovo.com.br",
+    "fam_placardefutebol.com.br",
+    "fam_poder360.com.br",
+    "fam_protipster.pt",
+    "fam_publico.pt",
+    "fam_r7.com",
+    "fam_seucreditodigital.com.br",
+    "fam_sitedeapostas.com",
+    "fam_sitesdeapostas.bet",
+    "fam_somosfanaticos.fans",
+    "fam_tecmundo.com.br",
+    "fam_tecnoblog.net",
+    "fam_terra.com.br",
+    "fam_topmidianews.com.br",
+    "fam_tudocelular.com",
+    "fam_ufms.br",
+    "fam_uol",
+    "fam_wincomparator.com"
+  ],
+  "reference_pool_families": [
+    "fam_dust2.com.br",
+    "fam_exame.com",
+    "fam_fogao.net",
+    "fam_futebolinterior.com.br",
+    "fam_gazetadopovo.com.br",
+    "fam_gazetaesportiva.com",
+    "fam_goal.com",
+    "fam_ig.com.br",
+    "fam_infomoney.com.br",
+    "fam_jogada10.com.br",
+    "fam_lakersbrasil.com",
+    "fam_mightytips.com.br",
+    "fam_observador.pt",
+    "fam_onefootball.com",
+    "fam_sportytrader",
+    "fam_torcedores.com",
+    "fam_trivela.com.br"
+  ],
+  "dev_domains": [
+    "abola.pt",
+    "academiadasapostas.com",
+    "academiadasapostasbrasil.com",
+    "aposta.pt",
+    "aposta10.com",
+    "apostaganha.com",
+    "apostalegal.com",
+    "apostalegal.pt",
+    "apostaslegais.com.br",
+    "apostasonline.pt",
+    "br.bolavip.com",
+    "campograndenews.com.br",
+    "canaltech.com.br",
+    "clubedaposta.com",
+    "cmjornal.pt",
+    "cnnbrasil.com.br",
+    "codigosbonus.com",
+    "correiobraziliense.com.br",
+    "correiodoestado.com.br",
+    "diariodonordeste.verdesmares.com.br",
+    "dn.pt",
+    "douradosnews.com.br",
+    "em.com.br",
+    "espn.com.br",
+    "esportelandia.com.br",
+    "flashscore.com.br",
+    "flashscore.pt",
+    "folha.uol.com.br",
+    "footballpredictions.net",
+    "futebol.com",
+    "futebol365.pt",
+    "g1.globo.com",
+    "ge.globo.com",
+    "itatiaia.com.br",
+    "kabum.com.br",
+    "lance.com.br",
+    "legalbet.pt",
+    "livescore.com",
+    "metropoles.com",
+    "meutimao.com.br",
+    "moneytimes.com.br",
+    "netvasco.com.br",
+    "nsctotal.com.br",
+    "nubank.com.br",
+    "oddsscanner.com",
+    "olhardigital.com.br",
+    "opovo.com.br",
+    "placardefutebol.com.br",
+    "poder360.com.br",
+    "protipster.pt",
+    "publico.pt",
+    "r7.com",
+    "record.pt",
+    "seucreditodigital.com.br",
+    "sitedeapostas.com",
+    "sitesdeapostas.bet",
+    "somosfanaticos.fans",
+    "tecmundo.com.br",
+    "tecnoblog.net",
+    "terra.com.br",
+    "topmidianews.com.br",
+    "tudocelular.com",
+    "ufms.br",
+    "uol.com.br",
+    "wincomparator.com"
+  ],
+  "reference_pool_domains": [
+    "dust2.com.br",
+    "exame.com",
+    "fogao.net",
+    "futebolinterior.com.br",
+    "gazetadopovo.com.br",
+    "gazetaesportiva.com",
+    "goal.com",
+    "ig.com.br",
+    "infomoney.com.br",
+    "jogada10.com.br",
+    "lakersbrasil.com",
+    "mightytips.com.br",
+    "observador.pt",
+    "onefootball.com",
+    "sportytrader.com",
+    "sportytrader.pt",
+    "torcedores.com",
+    "trivela.com.br"
+  ],
+  "dev_summary": {
+    "n_families": 59,
+    "n_domains": 65,
+    "n_elements": 25844,
+    "n_weak_positives": 515
+  },
+  "reference_pool_summary": {
+    "n_families": 17,
+    "n_positive_families": 6,
+    "n_domains": 18,
+    "n_elements": 6419,
+    "element_share": 0.199,
+    "n_weak_positives": 311,
+    "weak_positive_share": 0.3765
+  },
+  "families": [
+    {
+      "family_id": "fam_abola.pt",
+      "domains": [
+        "abola.pt"
+      ],
+      "n_elements": 585,
+      "n_weak_positives": 2
+    },
+    {
+      "family_id": "fam_academiadasapostas",
+      "domains": [
+        "academiadasapostas.com",
+        "academiadasapostasbrasil.com"
+      ],
+      "n_elements": 785,
+      "n_weak_positives": 196
+    },
+    {
+      "family_id": "fam_aposta.pt",
+      "domains": [
+        "aposta.pt"
+      ],
+      "n_elements": 101,
+      "n_weak_positives": 6
+    },
+    {
+      "family_id": "fam_aposta10.com",
+      "domains": [
+        "aposta10.com"
+      ],
+      "n_elements": 227,
+      "n_weak_positives": 46
+    },
+    {
+      "family_id": "fam_apostaganha.com",
+      "domains": [
+        "apostaganha.com"
+      ],
+      "n_elements": 117,
+      "n_weak_positives": 6
+    },
+    {
+      "family_id": "fam_apostalegal",
+      "domains": [
+        "apostalegal.com",
+        "apostalegal.pt"
+      ],
+      "n_elements": 668,
+      "n_weak_positives": 78
+    },
+    {
+      "family_id": "fam_apostaslegais.com.br",
+      "domains": [
+        "apostaslegais.com.br"
+      ],
+      "n_elements": 99,
+      "n_weak_positives": 2
+    },
+    {
+      "family_id": "fam_apostasonline.pt",
+      "domains": [
+        "apostasonline.pt"
+      ],
+      "n_elements": 142,
+      "n_weak_positives": 28
+    },
+    {
+      "family_id": "fam_bolavip",
+      "domains": [
+        "br.bolavip.com"
+      ],
+      "n_elements": 285,
+      "n_weak_positives": 11
+    },
+    {
+      "family_id": "fam_campograndenews.com.br",
+      "domains": [
+        "campograndenews.com.br"
+      ],
+      "n_elements": 268,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_canaltech.com.br",
+      "domains": [
+        "canaltech.com.br"
+      ],
+      "n_elements": 163,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_clubedaposta.com",
+      "domains": [
+        "clubedaposta.com"
+      ],
+      "n_elements": 365,
+      "n_weak_positives": 17
+    },
+    {
+      "family_id": "fam_cnnbrasil.com.br",
+      "domains": [
+        "cnnbrasil.com.br"
+      ],
+      "n_elements": 452,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_codigosbonus.com",
+      "domains": [
+        "codigosbonus.com"
+      ],
+      "n_elements": 58,
+      "n_weak_positives": 8
+    },
+    {
+      "family_id": "fam_correiobraziliense.com.br",
+      "domains": [
+        "correiobraziliense.com.br"
+      ],
+      "n_elements": 416,
+      "n_weak_positives": 1
+    },
+    {
+      "family_id": "fam_correiodoestado.com.br",
+      "domains": [
+        "correiodoestado.com.br"
+      ],
+      "n_elements": 265,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_diariodonordeste.verdesmares.com.br",
+      "domains": [
+        "diariodonordeste.verdesmares.com.br"
+      ],
+      "n_elements": 255,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_dn.pt",
+      "domains": [
+        "dn.pt"
+      ],
+      "n_elements": 258,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_douradosnews.com.br",
+      "domains": [
+        "douradosnews.com.br"
+      ],
+      "n_elements": 169,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_dust2.com.br",
+      "domains": [
+        "dust2.com.br"
+      ],
+      "n_elements": 100,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_em.com.br",
+      "domains": [
+        "em.com.br"
+      ],
+      "n_elements": 504,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_espn.com.br",
+      "domains": [
+        "espn.com.br"
+      ],
+      "n_elements": 401,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_esportelandia.com.br",
+      "domains": [
+        "esportelandia.com.br"
+      ],
+      "n_elements": 212,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_exame.com",
+      "domains": [
+        "exame.com"
+      ],
+      "n_elements": 282,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_flashscore",
+      "domains": [
+        "flashscore.com.br",
+        "flashscore.pt"
+      ],
+      "n_elements": 2465,
+      "n_weak_positives": 2
+    },
+    {
+      "family_id": "fam_fogao.net",
+      "domains": [
+        "fogao.net"
+      ],
+      "n_elements": 2,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_footballpredictions.net",
+      "domains": [
+        "footballpredictions.net"
+      ],
+      "n_elements": 191,
+      "n_weak_positives": 1
+    },
+    {
+      "family_id": "fam_futebol.com",
+      "domains": [
+        "futebol.com"
+      ],
+      "n_elements": 81,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_futebol365.pt",
+      "domains": [
+        "futebol365.pt"
+      ],
+      "n_elements": 489,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_futebolinterior.com.br",
+      "domains": [
+        "futebolinterior.com.br"
+      ],
+      "n_elements": 435,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_gazetadopovo.com.br",
+      "domains": [
+        "gazetadopovo.com.br"
+      ],
+      "n_elements": 445,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_gazetaesportiva.com",
+      "domains": [
+        "gazetaesportiva.com"
+      ],
+      "n_elements": 1106,
+      "n_weak_positives": 50
+    },
+    {
+      "family_id": "fam_globo",
+      "domains": [
+        "g1.globo.com",
+        "ge.globo.com"
+      ],
+      "n_elements": 1403,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_goal.com",
+      "domains": [
+        "goal.com"
+      ],
+      "n_elements": 344,
+      "n_weak_positives": 41
+    },
+    {
+      "family_id": "fam_ig.com.br",
+      "domains": [
+        "ig.com.br"
+      ],
+      "n_elements": 390,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_infomoney.com.br",
+      "domains": [
+        "infomoney.com.br"
+      ],
+      "n_elements": 338,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_itatiaia.com.br",
+      "domains": [
+        "itatiaia.com.br"
+      ],
+      "n_elements": 394,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_jogada10.com.br",
+      "domains": [
+        "jogada10.com.br"
+      ],
+      "n_elements": 269,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_kabum.com.br",
+      "domains": [
+        "kabum.com.br"
+      ],
+      "n_elements": 359,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_lakersbrasil.com",
+      "domains": [
+        "lakersbrasil.com"
+      ],
+      "n_elements": 49,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_lance.com.br",
+      "domains": [
+        "lance.com.br"
+      ],
+      "n_elements": 393,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_legalbet.pt",
+      "domains": [
+        "legalbet.pt"
+      ],
+      "n_elements": 170,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_livescore.com",
+      "domains": [
+        "livescore.com"
+      ],
+      "n_elements": 82,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_medialivre",
+      "domains": [
+        "cmjornal.pt",
+        "record.pt"
+      ],
+      "n_elements": 1742,
+      "n_weak_positives": 3
+    },
+    {
+      "family_id": "fam_metropoles.com",
+      "domains": [
+        "metropoles.com"
+      ],
+      "n_elements": 139,
+      "n_weak_positives": 4
+    },
+    {
+      "family_id": "fam_meutimao.com.br",
+      "domains": [
+        "meutimao.com.br"
+      ],
+      "n_elements": 814,
+      "n_weak_positives": 1
+    },
+    {
+      "family_id": "fam_mightytips.com.br",
+      "domains": [
+        "mightytips.com.br"
+      ],
+      "n_elements": 727,
+      "n_weak_positives": 48
+    },
+    {
+      "family_id": "fam_moneytimes.com.br",
+      "domains": [
+        "moneytimes.com.br"
+      ],
+      "n_elements": 325,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_netvasco.com.br",
+      "domains": [
+        "netvasco.com.br"
+      ],
+      "n_elements": 146,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_nsctotal.com.br",
+      "domains": [
+        "nsctotal.com.br"
+      ],
+      "n_elements": 322,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_nubank.com.br",
+      "domains": [
+        "nubank.com.br"
+      ],
+      "n_elements": 172,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_observador.pt",
+      "domains": [
+        "observador.pt"
+      ],
+      "n_elements": 602,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_oddsscanner.com",
+      "domains": [
+        "oddsscanner.com"
+      ],
+      "n_elements": 244,
+      "n_weak_positives": 8
+    },
+    {
+      "family_id": "fam_olhardigital.com.br",
+      "domains": [
+        "olhardigital.com.br"
+      ],
+      "n_elements": 252,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_onefootball.com",
+      "domains": [
+        "onefootball.com"
+      ],
+      "n_elements": 170,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_opovo.com.br",
+      "domains": [
+        "opovo.com.br"
+      ],
+      "n_elements": 313,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_placardefutebol.com.br",
+      "domains": [
+        "placardefutebol.com.br"
+      ],
+      "n_elements": 505,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_poder360.com.br",
+      "domains": [
+        "poder360.com.br"
+      ],
+      "n_elements": 558,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_protipster.pt",
+      "domains": [
+        "protipster.pt"
+      ],
+      "n_elements": 388,
+      "n_weak_positives": 24
+    },
+    {
+      "family_id": "fam_publico.pt",
+      "domains": [
+        "publico.pt"
+      ],
+      "n_elements": 816,
+      "n_weak_positives": 1
+    },
+    {
+      "family_id": "fam_r7.com",
+      "domains": [
+        "r7.com"
+      ],
+      "n_elements": 1113,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_seucreditodigital.com.br",
+      "domains": [
+        "seucreditodigital.com.br"
+      ],
+      "n_elements": 242,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_sitedeapostas.com",
+      "domains": [
+        "sitedeapostas.com"
+      ],
+      "n_elements": 331,
+      "n_weak_positives": 61
+    },
+    {
+      "family_id": "fam_sitesdeapostas.bet",
+      "domains": [
+        "sitesdeapostas.bet"
+      ],
+      "n_elements": 89,
+      "n_weak_positives": 6
+    },
+    {
+      "family_id": "fam_somosfanaticos.fans",
+      "domains": [
+        "somosfanaticos.fans"
+      ],
+      "n_elements": 455,
+      "n_weak_positives": 2
+    },
+    {
+      "family_id": "fam_sportytrader",
+      "domains": [
+        "sportytrader.com",
+        "sportytrader.pt"
+      ],
+      "n_elements": 568,
+      "n_weak_positives": 134
+    },
+    {
+      "family_id": "fam_tecmundo.com.br",
+      "domains": [
+        "tecmundo.com.br"
+      ],
+      "n_elements": 308,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_tecnoblog.net",
+      "domains": [
+        "tecnoblog.net"
+      ],
+      "n_elements": 234,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_terra.com.br",
+      "domains": [
+        "terra.com.br"
+      ],
+      "n_elements": 691,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_topmidianews.com.br",
+      "domains": [
+        "topmidianews.com.br"
+      ],
+      "n_elements": 173,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_torcedores.com",
+      "domains": [
+        "torcedores.com"
+      ],
+      "n_elements": 302,
+      "n_weak_positives": 17
+    },
+    {
+      "family_id": "fam_trivela.com.br",
+      "domains": [
+        "trivela.com.br"
+      ],
+      "n_elements": 290,
+      "n_weak_positives": 21
+    },
+    {
+      "family_id": "fam_tudocelular.com",
+      "domains": [
+        "tudocelular.com"
+      ],
+      "n_elements": 319,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_ufms.br",
+      "domains": [
+        "ufms.br"
+      ],
+      "n_elements": 570,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_uol",
+      "domains": [
+        "folha.uol.com.br",
+        "uol.com.br"
+      ],
+      "n_elements": 1755,
+      "n_weak_positives": 0
+    },
+    {
+      "family_id": "fam_wincomparator.com",
+      "domains": [
+        "wincomparator.com"
+      ],
+      "n_elements": 6,
+      "n_weak_positives": 1
+    }
+  ]
+}

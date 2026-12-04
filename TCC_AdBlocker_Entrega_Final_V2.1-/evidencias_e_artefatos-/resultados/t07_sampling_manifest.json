@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "isolation_checks": {
+    "zero_overlap_with_weak_audit": true,
+    "zero_overlap_with_audit_holdout": true
+  },
+  "neutral_triage_criteria": [
+    "is_third_party == 1",
+    "is_iframe == 1",
+    "target in {'_blank', 'blank'}",
+    "rel token in {'nofollow', 'noopener', 'noreferrer', 'external'}",
+    "tag == 'container'"
+  ],
+  "reference_pool": {
+    "total_elements": 6419,
+    "triage_eligible_elements": 1728,
+    "non_triage_elements": 4691,
+    "triage_share": 0.269201,
+    "n_random": 100,
+    "n_triage": 200,
+    "sample_total": 300,
+    "pi_triage": 0.1313194913249438,
+    "pi_non_triage": 0.015578750584203147,
+    "sum_all_pool_pi": 300.0,
+    "horvitz_thompson_estimated_pool_size": 6527.63,
+    "stratum_counts": {
+      "neutral_triage": 200,
+      "random": 100
+    },
+    "unique_families_in_sample": 17,
+    "family_counts": {
+      "fam_dust2.com.br": 4,
+      "fam_exame.com": 23,
+      "fam_fogao.net": 1,
+      "fam_futebolinterior.com.br": 13,
+      "fam_gazetadopovo.com.br": 25,
+      "fam_gazetaesportiva.com": 41,
+      "fam_goal.com": 15,
+      "fam_ig.com.br": 46,
+      "fam_infomoney.com.br": 16,
+      "fam_jogada10.com.br": 5,
+      "fam_lakersbrasil.com": 3,
+      "fam_mightytips.com.br": 44,
+      "fam_observador.pt": 16,
+      "fam_onefootball.com": 6,
+      "fam_sportytrader": 24,
+      "fam_torcedores.com": 10,
+      "fam_trivela.com.br": 8
+    }
+  },
+  "dev_noise_audit_sample": {
+    "n_weak_pos": 60,
+    "n_weak_neg": 40,
+    "sample_total": 100
+  },
+  "files_sha256": {
+    "gold_v2_sample_blind.csv": "749dd7d567f786f68a07de112c11fab0cbabee931b0c0f3d422659accf31da43",
+    "gold_v2_sampling_meta.csv": "171eaae38037422bf7fdd895cb9329196c3cb645c9591f058c804530d767fa27",
+    "dev_noise_audit_sample.csv": "8c22099e92bb7da87225c9bdcd6e52cb805dde1b7a81be5faa56876a48857380",
+    "dev_noise_audit_meta.csv": "86e6fa371dee4013728da0d7c55688b193c86638f68ec1fb447662abc3eb222d",
+    "gold_v2_sample_blind_canonical_id": "3b9c12946ec091047fe9eb114585d6a1f8b401a877d767d5ecc12fbae6edec65"
+  }
+}

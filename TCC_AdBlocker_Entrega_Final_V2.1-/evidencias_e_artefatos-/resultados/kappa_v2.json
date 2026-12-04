@@ -1,0 +1,53 @@
+{
+  "status": "COMPUTED",
+  "computed_at_utc": "2026-11-21T17:28:38.049710+00:00",
+  "seed": 42,
+  "bootstrap_n": 2000,
+  "annotators": {
+    "r1": "Rudinei",
+    "r2": "joao"
+  },
+  "n": 300,
+  "kappa": 0.4746689694876225,
+  "observed_agreement": 0.7566666666666667,
+  "chance_agreement": 0.5367999999999999,
+  "disagreements": 73,
+  "interpretation": "Moderada",
+  "raw_agreement": 0.7566666666666667,
+  "pabak": 0.5133333333333334,
+  "pabak_interpretation": "Moderada",
+  "pabak_bootstrap_ci95": [
+    0.41333333333333333,
+    0.6133333333333333
+  ],
+  "asymptotic_ci95": [
+    0.3774052196530375,
+    0.5719327193222075
+  ],
+  "bootstrap_ci95": [
+    0.37465815428488064,
+    0.5773867133484933
+  ],
+  "confusion_matrix_2x2": {
+    "r1_1_r2_1": 66,
+    "r1_1_r2_0": 61,
+    "r1_0_r2_1": 12,
+    "r1_0_r2_0": 161,
+    "matrix": [
+      [
+        66,
+        61
+      ],
+      [
+        12,
+        161
+      ]
+    ]
+  },
+  "uncertain_r1_count": 11,
+  "uncertain_r2_count": 49,
+  "either_uncertain_count": 57,
+  "both_uncertain_count": 3,
+  "adjudication_queue_count": 73,
+  "disagreements_csv": "D:\\Documentos\\GU\\Antigravity\\Pessoal\\João\\tcc-adblocker-v2\\data\\labels\\disagreements_to_consensus.csv"
+}

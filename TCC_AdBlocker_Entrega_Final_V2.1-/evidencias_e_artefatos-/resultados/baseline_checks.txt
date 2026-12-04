@@ -1,0 +1,35 @@
+﻿=== UV SYNC + NPM CI + PLAYWRIGHT OK ===
+All checks passed!
+
+41 files already formatted
+
+
+> tcc-adblocker@0.1.0 test:js
+> vitest run tests/js
+
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mD:/Documentos/GU/Antigravity/Pessoal/João/tcc-adblocker-v2[39m
+
+ [32m✓[39m tests/js/classifier.test.mjs [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 20:15:31
+[2m   Duration [22m 871ms[2m (transform 63ms, setup 0ms, collect 69ms, tests 10ms, environment 0ms, prepare 271ms)[22m
+
+
+
+> tcc-adblocker@0.1.0 build:ext
+> node extension/build.mjs
+
+Extensão empacotada em D:\Documentos\GU\Antigravity\Pessoal\João\tcc-adblocker-v2\extension\dist (modelo: model.json)
+
+...................................                                      [100%]
+35 passed in 91.78s (0:01:31)
+
+
+> tcc-adblocker@0.1.0 test:e2e
+> node tests/e2e/run_e2e.mjs
+
+E2E OK: DNR bloqueou 007win.com, 5 candidatos avaliados, anúncio e contêiner detectados/ocultados, negativo difícil preservado, Estratégia B validada e 0 chamadas externas.
+

@@ -1,0 +1,918 @@
+{
+  "winner_mode_analyzed": "M3",
+  "full_dev_selected_C": 10.0,
+  "full_dev_selected_threshold": 0.999978,
+  "full_dev_5fold_selection": {
+    "selected": {
+      "oof_f1": 0.15,
+      "oof_precision": 0.933333,
+      "oof_recall": 0.081553,
+      "reached_target": true,
+      "reached_min_recall": true
+    },
+    "trials": [
+      {
+        "C": 0.1,
+        "threshold": 0.9901130568191906,
+        "oof_f1": 0.095588,
+        "oof_precision": 0.896552,
+        "oof_recall": 0.050485,
+        "reached_target": false,
+        "reached_min_recall": true
+      },
+      {
+        "C": 1.0,
+        "threshold": 0.9949290211161408,
+        "oof_f1": 0.31761,
+        "oof_precision": 0.834711,
+        "oof_recall": 0.196117,
+        "reached_target": false,
+        "reached_min_recall": true
+      },
+      {
+        "C": 10.0,
+        "threshold": 0.9999775516518264,
+        "oof_f1": 0.15,
+        "oof_precision": 0.933333,
+        "oof_recall": 0.081553,
+        "reached_target": true,
+        "reached_min_recall": true
+      }
+    ]
+  },
+  "vocabulary_size": 20000,
+  "intercept": -7.180966,
+  "n_top30_pos_brand_tokens": 8,
+  "n_top30_neg_brand_tokens": 0,
+  "top_coefficients": {
+    "top_positive": [
+      {
+        "ngram": "bet",
+        "coef": 8.412231,
+        "is_brand_token": true,
+        "matched_brands": [
+          "1xbet",
+          "20bet",
+          "22bet",
+          "alfabet",
+          "b1bet"
+        ],
+        "brand_occurrence_share_in_dev": 0.6819,
+        "top_dev_surface_words": [
+          "betano",
+          "bet365",
+          "bet",
+          "betclic"
+        ]
+      },
+      {
+        "ngram": " bet",
+        "coef": 6.471489,
+        "is_brand_token": true,
+        "matched_brands": [
+          "1xbet",
+          "20bet",
+          "22bet",
+          "alfabet",
+          "b1bet"
+        ],
+        "brand_occurrence_share_in_dev": 0.7604,
+        "top_dev_surface_words": [
+          "betano",
+          "bet365",
+          "bet",
+          "betclic"
+        ]
+      },
+      {
+        "ngram": "ir ",
+        "coef": 6.128501,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0504,
+        "top_dev_surface_words": [
+          "ir",
+          "exibir",
+          "abrir",
+          "assistir"
+        ]
+      },
+      {
+        "ngram": "bonu",
+        "coef": 5.436445,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "wettbonus",
+          "bonusser",
+          "bonuses"
+        ]
+      },
+      {
+        "ngram": "onus",
+        "coef": 5.436445,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "wettbonus",
+          "bonusser",
+          "bonuses"
+        ]
+      },
+      {
+        "ngram": "bonus",
+        "coef": 5.436445,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "wettbonus",
+          "bonusser",
+          "bonuses"
+        ]
+      },
+      {
+        "ngram": " be",
+        "coef": 5.361926,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.4729,
+        "top_dev_surface_words": [
+          "betano",
+          "bet365",
+          "bet",
+          "benfica"
+        ]
+      },
+      {
+        "ngram": "nus",
+        "coef": 5.358057,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "wettbonus",
+          "inusitado",
+          "linus"
+        ]
+      },
+      {
+        "ngram": "onu",
+        "coef": 5.272138,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "pronuncia",
+          "onu",
+          "wettbonus"
+        ]
+      },
+      {
+        "ngram": " bonu",
+        "coef": 5.269851,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "bonusser",
+          "bonuses",
+          "bonuser"
+        ]
+      },
+      {
+        "ngram": " ja ",
+        "coef": 5.184725,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "ja"
+        ]
+      },
+      {
+        "ngram": "adas",
+        "coef": 5.049403,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "cadastrar",
+          "regulamentadas",
+          "cruzadas",
+          "cadastro"
+        ]
+      },
+      {
+        "ngram": "bon",
+        "coef": 5.028148,
+        "is_brand_token": false,
+        "matched_brands": [
+          "rabona"
+        ],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "globonews",
+          "bonito",
+          "bonny2004"
+        ]
+      },
+      {
+        "ngram": "astra",
+        "coef": 5.025818,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "cadastrar",
+          "canastra",
+          "tatu-canastra",
+          "entrarcadastrar"
+        ]
+      },
+      {
+        "ngram": " bon",
+        "coef": 4.968241,
+        "is_brand_token": false,
+        "matched_brands": [
+          "rabona"
+        ],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "bonito",
+          "bonny2004",
+          "bond"
+        ]
+      },
+      {
+        "ngram": "/5 ",
+        "coef": 4.945243,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": []
+      },
+      {
+        "ngram": "ja ",
+        "coef": 4.756927,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "veja",
+          "ja",
+          "loja",
+          "beja"
+        ]
+      },
+      {
+        "ngram": "onus ",
+        "coef": 4.713466,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "wettbonus"
+        ]
+      },
+      {
+        "ngram": "nus ",
+        "coef": 4.65783,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "wettbonus",
+          "linus",
+          "lanus"
+        ]
+      },
+      {
+        "ngram": " ir ",
+        "coef": 4.459371,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "ir"
+        ]
+      },
+      {
+        "ngram": "das",
+        "coef": 4.436077,
+        "is_brand_token": false,
+        "matched_brands": [
+          "betdasorte",
+          "esportes da sorte",
+          "esportesdasorte"
+        ],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "das",
+          "todas",
+          "cadastrar",
+          "boas-vindas"
+        ]
+      },
+      {
+        "ngram": " bet3",
+        "coef": 4.397474,
+        "is_brand_token": true,
+        "matched_brands": [
+          "bet365"
+        ],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "bet365",
+          "bet365-logo"
+        ]
+      },
+      {
+        "ngram": "ar ",
+        "coef": 4.320923,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "apostar",
+          "mostrar",
+          "jogar",
+          "visitar"
+        ]
+      },
+      {
+        "ngram": " bo",
+        "coef": 4.222388,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "bonus",
+          "botafogo",
+          "bola",
+          "bolsonaro"
+        ]
+      },
+      {
+        "ngram": "sino ",
+        "coef": 4.179979,
+        "is_brand_token": false,
+        "matched_brands": [
+          "888casino",
+          "wjcasino"
+        ],
+        "brand_occurrence_share_in_dev": 0.0094,
+        "top_dev_surface_words": [
+          "casino",
+          "cassino",
+          "ensino",
+          "assassino"
+        ]
+      },
+      {
+        "ngram": "t36",
+        "coef": 4.143022,
+        "is_brand_token": true,
+        "matched_brands": [
+          "bet365"
+        ],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "bet365",
+          "bet365-logo"
+        ]
+      },
+      {
+        "ngram": "t365",
+        "coef": 4.143022,
+        "is_brand_token": true,
+        "matched_brands": [
+          "bet365"
+        ],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "bet365",
+          "bet365-logo"
+        ]
+      },
+      {
+        "ngram": "bet3",
+        "coef": 4.143022,
+        "is_brand_token": true,
+        "matched_brands": [
+          "bet365"
+        ],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "bet365",
+          "bet365-logo"
+        ]
+      },
+      {
+        "ngram": "et3",
+        "coef": 4.143022,
+        "is_brand_token": true,
+        "matched_brands": [
+          "bet365"
+        ],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "bet365",
+          "bet365-logo"
+        ]
+      },
+      {
+        "ngram": "et36",
+        "coef": 4.143022,
+        "is_brand_token": true,
+        "matched_brands": [
+          "bet365"
+        ],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "bet365",
+          "bet365-logo"
+        ]
+      }
+    ],
+    "top_negative": [
+      {
+        "ngram": "os ",
+        "coef": -2.193165,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "jogos",
+          "os",
+          "dados",
+          "dos"
+        ]
+      },
+      {
+        "ngram": " play",
+        "coef": -2.07511,
+        "is_brand_token": false,
+        "matched_brands": [
+          "bacanaplay",
+          "playuzu"
+        ],
+        "brand_occurrence_share_in_dev": 0.0081,
+        "top_dev_surface_words": [
+          "play",
+          "playoffs",
+          "playstation",
+          "play-off"
+        ]
+      },
+      {
+        "ngram": "digos",
+        "coef": -1.80546,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "codigos"
+        ]
+      },
+      {
+        "ngram": "pre",
+        "coef": -1.688849,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "pre-jogo",
+          "premier",
+          "representando",
+          "presidente"
+        ]
+      },
+      {
+        "ngram": " di",
+        "coef": -1.671862,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "dia",
+          "divisao",
+          "diz",
+          "dicas"
+        ]
+      },
+      {
+        "ngram": "igos ",
+        "coef": -1.629789,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "artigos",
+          "codigos",
+          "amigos",
+          "antigos"
+        ]
+      },
+      {
+        "ngram": "igos",
+        "coef": -1.629717,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "artigos",
+          "codigos",
+          "amigos",
+          "antigos"
+        ]
+      },
+      {
+        "ngram": "ay ",
+        "coef": -1.627149,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.1237,
+        "top_dev_surface_words": [
+          "friday",
+          "play",
+          "bacanaplay",
+          "betway"
+        ]
+      },
+      {
+        "ngram": " ma",
+        "coef": -1.523356,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "mais",
+          "mas",
+          "materia",
+          "madrid"
+        ]
+      },
+      {
+        "ngram": " na",
+        "coef": -1.452923,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "na",
+          "nao",
+          "nacional",
+          "nas"
+        ]
+      },
+      {
+        "ngram": " pre",
+        "coef": -1.398021,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "pre-jogo",
+          "premier",
+          "presidente",
+          "preto"
+        ]
+      },
+      {
+        "ngram": "pt ",
+        "coef": -1.388143,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.8624,
+        "top_dev_surface_words": [
+          "pt",
+          "chatgpt",
+          "adopt",
+          "concept"
+        ]
+      },
+      {
+        "ngram": " de ",
+        "coef": -1.361323,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 1.0,
+        "top_dev_surface_words": [
+          "de"
+        ]
+      },
+      {
+        "ngram": "res",
+        "coef": -1.342233,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "melhores",
+          "jogadores",
+          "resultados",
+          "libertadores"
+        ]
+      },
+      {
+        "ngram": "na ",
+        "coef": -1.320031,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "na",
+          "feminina",
+          "pagina",
+          "sul-americana"
+        ]
+      },
+      {
+        "ngram": "ia ",
+        "coef": -1.305122,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "dia",
+          "guia",
+          "ia",
+          "noticia"
+        ]
+      },
+      {
+        "ngram": "sites",
+        "coef": -1.286659,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "sites",
+          "futbol_sites",
+          "sitesul-americana",
+          "sitesexo"
+        ]
+      },
+      {
+        "ngram": " leg",
+        "coef": -1.264542,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "legal",
+          "legais",
+          "legalbet",
+          "legislacao"
+        ]
+      },
+      {
+        "ngram": "mo ",
+        "coef": -1.256518,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "como",
+          "racismo",
+          "mesmo",
+          "remo"
+        ]
+      },
+      {
+        "ngram": "ter",
+        "coef": -1.238958,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "internacional",
+          "terminado",
+          "twitter",
+          "materia"
+        ]
+      },
+      {
+        "ngram": "ina",
+        "coef": -1.2351,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "feminina",
+          "pagina",
+          "terminado",
+          "final"
+        ]
+      },
+      {
+        "ngram": "play ",
+        "coef": -1.219585,
+        "is_brand_token": false,
+        "matched_brands": [
+          "bacanaplay",
+          "playuzu"
+        ],
+        "brand_occurrence_share_in_dev": 0.24,
+        "top_dev_surface_words": [
+          "play",
+          "bacanaplay",
+          "display",
+          "overplay"
+        ]
+      },
+      {
+        "ngram": "re ",
+        "coef": -1.218406,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "sobre",
+          "abre",
+          "entre",
+          "morre"
+        ]
+      },
+      {
+        "ngram": "lay ",
+        "coef": -1.217235,
+        "is_brand_token": false,
+        "matched_brands": [
+          "bacanaplay",
+          "playuzu"
+        ],
+        "brand_occurrence_share_in_dev": 0.2264,
+        "top_dev_surface_words": [
+          "play",
+          "bacanaplay",
+          "display",
+          "overplay"
+        ]
+      },
+      {
+        "ngram": "omo ",
+        "coef": -1.202023,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "como",
+          "autonomo",
+          "promo",
+          "opinodromo"
+        ]
+      },
+      {
+        "ngram": "gos",
+        "coef": -1.198571,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "jogos",
+          "artigos",
+          "gostei",
+          "codigos"
+        ]
+      },
+      {
+        "ngram": "l? ",
+        "coef": -1.196378,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": []
+      },
+      {
+        "ngram": "tro",
+        "coef": -1.192539,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "outros",
+          "quatro",
+          "centro",
+          "gastronomia"
+        ]
+      },
+      {
+        "ngram": "como",
+        "coef": -1.181258,
+        "is_brand_token": false,
+        "matched_brands": [],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "como",
+          "incomodo",
+          "comove",
+          "monzacomo"
+        ]
+      },
+      {
+        "ngram": "nos ",
+        "coef": -1.176394,
+        "is_brand_token": false,
+        "matched_brands": [
+          "donosdabola"
+        ],
+        "brand_occurrence_share_in_dev": 0.0,
+        "top_dev_surface_words": [
+          "anos",
+          "nos",
+          "casinos",
+          "menos"
+        ]
+      }
+    ]
+  },
+  "exploratory_ablation_M4_no_brand_names": {
+    "note": "Ablação exclusivamente exploratória e interpretativa (PREREG_V2.md §4); nunca selecionável.",
+    "n_dev_texts_modified_by_brand_masking": 819,
+    "nested_cv_summary": {
+      "micro_oof": {
+        "n_total": 25844,
+        "n_positives": 515,
+        "predicted_positives": 101,
+        "tp": 67,
+        "fp": 34,
+        "tn": 25295,
+        "fn": 448,
+        "precision": 0.663366,
+        "recall": 0.130097,
+        "f1": 0.217532,
+        "pr_auc": 0.526859,
+        "roc_auc": 0.936347
+      },
+      "positive_families_macro": {
+        "n_positive_families": 24,
+        "recall_mean": 0.126608,
+        "recall_median": 0.01087,
+        "n_families_with_predictions": 13,
+        "precision_mean_where_predicted": 0.791029,
+        "precision_median_where_predicted": 1.0
+      },
+      "negative_families_summary": {
+        "n_negative_families": 35,
+        "total_elements": 14316,
+        "total_false_positives": 7,
+        "families_with_fp": [
+          {
+            "family_id": "fam_futebol365.pt",
+            "fp": 3,
+            "n_total": 489
+          },
+          {
+            "family_id": "fam_legalbet.pt",
+            "fp": 4,
+            "n_total": 170
+          }
+        ]
+      },
+      "family_cluster_bootstrap_ci95": {
+        "precision": {
+          "mean": 0.676384,
+          "median": 0.674288,
+          "ci95_low": 0.408086,
+          "ci95_high": 0.915104
+        },
+        "recall": {
+          "mean": 0.135802,
+          "median": 0.129789,
+          "ci95_low": 0.092974,
+          "ci95_high": 0.204926
+        },
+        "f1": {
+          "mean": 0.22334,
+          "median": 0.215909,
+          "ci95_low": 0.16055,
+          "ci95_high": 0.318195
+        }
+      },
+      "hyperparameters_across_folds": {
+        "c_counts": {
+          "0.1": 12,
+          "1.0": 7,
+          "10.0": 5
+        },
+        "threshold_median": 0.99021,
+        "threshold_min": 0.961102,
+        "threshold_max": 0.99844
+      }
+    }
+  }
+}

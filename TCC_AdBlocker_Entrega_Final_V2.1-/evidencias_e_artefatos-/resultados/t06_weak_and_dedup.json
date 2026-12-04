@@ -1,0 +1,804 @@
+{
+  "corpus_file": "crawl_v2.jsonl.gz",
+  "total_raw_elements": 32263,
+  "total_unique_near_duplicate_groups": 25652,
+  "overall_dedup_ratio": 0.7951,
+  "weak_audit_corpus_wide": {
+    "b1_positives": 37,
+    "weak_positives": 826,
+    "reason_counts": {
+      "lf_b1_domain": 37,
+      "lf_affiliate_cloak": 344,
+      "lf_promotional_bet_cta": 445,
+      "negative": 31437
+    }
+  },
+  "by_split_and_weak_stratum": {
+    "dev__weak_neg": {
+      "raw_count": 25329,
+      "unique_groups_effective": 19757,
+      "dedup_ratio": 0.78,
+      "effective_weight_sum": 19755.69
+    },
+    "dev__weak_pos": {
+      "raw_count": 515,
+      "unique_groups_effective": 424,
+      "dedup_ratio": 0.8233,
+      "effective_weight_sum": 423.31
+    },
+    "reference_pool__weak_neg": {
+      "raw_count": 6108,
+      "unique_groups_effective": 5194,
+      "dedup_ratio": 0.8504,
+      "effective_weight_sum": 5192.77
+    },
+    "reference_pool__weak_pos": {
+      "raw_count": 311,
+      "unique_groups_effective": 282,
+      "dedup_ratio": 0.9068,
+      "effective_weight_sum": 280.23
+    }
+  },
+  "by_family": [
+    {
+      "family_id": "fam_abola.pt",
+      "split": "dev",
+      "raw_count": 585,
+      "unique_groups_effective": 475,
+      "dedup_ratio": 0.812,
+      "weak_positives_raw": 2,
+      "weak_positives_effective_groups": 2,
+      "weak_negatives_effective_groups": 473
+    },
+    {
+      "family_id": "fam_academiadasapostas",
+      "split": "dev",
+      "raw_count": 785,
+      "unique_groups_effective": 590,
+      "dedup_ratio": 0.7516,
+      "weak_positives_raw": 196,
+      "weak_positives_effective_groups": 165,
+      "weak_negatives_effective_groups": 425
+    },
+    {
+      "family_id": "fam_aposta.pt",
+      "split": "dev",
+      "raw_count": 101,
+      "unique_groups_effective": 66,
+      "dedup_ratio": 0.6535,
+      "weak_positives_raw": 6,
+      "weak_positives_effective_groups": 3,
+      "weak_negatives_effective_groups": 64
+    },
+    {
+      "family_id": "fam_aposta10.com",
+      "split": "dev",
+      "raw_count": 227,
+      "unique_groups_effective": 170,
+      "dedup_ratio": 0.7489,
+      "weak_positives_raw": 46,
+      "weak_positives_effective_groups": 32,
+      "weak_negatives_effective_groups": 138
+    },
+    {
+      "family_id": "fam_apostaganha.com",
+      "split": "dev",
+      "raw_count": 117,
+      "unique_groups_effective": 103,
+      "dedup_ratio": 0.8803,
+      "weak_positives_raw": 6,
+      "weak_positives_effective_groups": 6,
+      "weak_negatives_effective_groups": 97
+    },
+    {
+      "family_id": "fam_apostalegal",
+      "split": "dev",
+      "raw_count": 668,
+      "unique_groups_effective": 506,
+      "dedup_ratio": 0.7575,
+      "weak_positives_raw": 78,
+      "weak_positives_effective_groups": 58,
+      "weak_negatives_effective_groups": 449
+    },
+    {
+      "family_id": "fam_apostaslegais.com.br",
+      "split": "dev",
+      "raw_count": 99,
+      "unique_groups_effective": 99,
+      "dedup_ratio": 1.0,
+      "weak_positives_raw": 2,
+      "weak_positives_effective_groups": 2,
+      "weak_negatives_effective_groups": 97
+    },
+    {
+      "family_id": "fam_apostasonline.pt",
+      "split": "dev",
+      "raw_count": 142,
+      "unique_groups_effective": 92,
+      "dedup_ratio": 0.6479,
+      "weak_positives_raw": 28,
+      "weak_positives_effective_groups": 22,
+      "weak_negatives_effective_groups": 70
+    },
+    {
+      "family_id": "fam_bolavip",
+      "split": "dev",
+      "raw_count": 285,
+      "unique_groups_effective": 242,
+      "dedup_ratio": 0.8491,
+      "weak_positives_raw": 11,
+      "weak_positives_effective_groups": 11,
+      "weak_negatives_effective_groups": 231
+    },
+    {
+      "family_id": "fam_campograndenews.com.br",
+      "split": "dev",
+      "raw_count": 268,
+      "unique_groups_effective": 243,
+      "dedup_ratio": 0.9067,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 243
+    },
+    {
+      "family_id": "fam_canaltech.com.br",
+      "split": "dev",
+      "raw_count": 163,
+      "unique_groups_effective": 152,
+      "dedup_ratio": 0.9325,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 152
+    },
+    {
+      "family_id": "fam_clubedaposta.com",
+      "split": "dev",
+      "raw_count": 365,
+      "unique_groups_effective": 318,
+      "dedup_ratio": 0.8712,
+      "weak_positives_raw": 17,
+      "weak_positives_effective_groups": 17,
+      "weak_negatives_effective_groups": 301
+    },
+    {
+      "family_id": "fam_cnnbrasil.com.br",
+      "split": "dev",
+      "raw_count": 452,
+      "unique_groups_effective": 431,
+      "dedup_ratio": 0.9535,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 431
+    },
+    {
+      "family_id": "fam_codigosbonus.com",
+      "split": "dev",
+      "raw_count": 58,
+      "unique_groups_effective": 58,
+      "dedup_ratio": 1.0,
+      "weak_positives_raw": 8,
+      "weak_positives_effective_groups": 8,
+      "weak_negatives_effective_groups": 50
+    },
+    {
+      "family_id": "fam_correiobraziliense.com.br",
+      "split": "dev",
+      "raw_count": 416,
+      "unique_groups_effective": 340,
+      "dedup_ratio": 0.8173,
+      "weak_positives_raw": 1,
+      "weak_positives_effective_groups": 1,
+      "weak_negatives_effective_groups": 339
+    },
+    {
+      "family_id": "fam_correiodoestado.com.br",
+      "split": "dev",
+      "raw_count": 265,
+      "unique_groups_effective": 196,
+      "dedup_ratio": 0.7396,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 196
+    },
+    {
+      "family_id": "fam_diariodonordeste.verdesmares.com.br",
+      "split": "dev",
+      "raw_count": 255,
+      "unique_groups_effective": 219,
+      "dedup_ratio": 0.8588,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 219
+    },
+    {
+      "family_id": "fam_dn.pt",
+      "split": "dev",
+      "raw_count": 258,
+      "unique_groups_effective": 195,
+      "dedup_ratio": 0.7558,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 195
+    },
+    {
+      "family_id": "fam_douradosnews.com.br",
+      "split": "dev",
+      "raw_count": 169,
+      "unique_groups_effective": 87,
+      "dedup_ratio": 0.5148,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 87
+    },
+    {
+      "family_id": "fam_dust2.com.br",
+      "split": "reference_pool",
+      "raw_count": 100,
+      "unique_groups_effective": 85,
+      "dedup_ratio": 0.85,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 85
+    },
+    {
+      "family_id": "fam_em.com.br",
+      "split": "dev",
+      "raw_count": 504,
+      "unique_groups_effective": 400,
+      "dedup_ratio": 0.7937,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 400
+    },
+    {
+      "family_id": "fam_espn.com.br",
+      "split": "dev",
+      "raw_count": 401,
+      "unique_groups_effective": 302,
+      "dedup_ratio": 0.7531,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 302
+    },
+    {
+      "family_id": "fam_esportelandia.com.br",
+      "split": "dev",
+      "raw_count": 212,
+      "unique_groups_effective": 158,
+      "dedup_ratio": 0.7453,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 158
+    },
+    {
+      "family_id": "fam_exame.com",
+      "split": "reference_pool",
+      "raw_count": 282,
+      "unique_groups_effective": 253,
+      "dedup_ratio": 0.8972,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 253
+    },
+    {
+      "family_id": "fam_flashscore",
+      "split": "dev",
+      "raw_count": 2465,
+      "unique_groups_effective": 2241,
+      "dedup_ratio": 0.9091,
+      "weak_positives_raw": 2,
+      "weak_positives_effective_groups": 2,
+      "weak_negatives_effective_groups": 2239
+    },
+    {
+      "family_id": "fam_fogao.net",
+      "split": "reference_pool",
+      "raw_count": 2,
+      "unique_groups_effective": 2,
+      "dedup_ratio": 1.0,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 2
+    },
+    {
+      "family_id": "fam_footballpredictions.net",
+      "split": "dev",
+      "raw_count": 191,
+      "unique_groups_effective": 175,
+      "dedup_ratio": 0.9162,
+      "weak_positives_raw": 1,
+      "weak_positives_effective_groups": 1,
+      "weak_negatives_effective_groups": 174
+    },
+    {
+      "family_id": "fam_futebol.com",
+      "split": "dev",
+      "raw_count": 81,
+      "unique_groups_effective": 81,
+      "dedup_ratio": 1.0,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 81
+    },
+    {
+      "family_id": "fam_futebol365.pt",
+      "split": "dev",
+      "raw_count": 489,
+      "unique_groups_effective": 430,
+      "dedup_ratio": 0.8793,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 430
+    },
+    {
+      "family_id": "fam_futebolinterior.com.br",
+      "split": "reference_pool",
+      "raw_count": 435,
+      "unique_groups_effective": 392,
+      "dedup_ratio": 0.9011,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 392
+    },
+    {
+      "family_id": "fam_gazetadopovo.com.br",
+      "split": "reference_pool",
+      "raw_count": 445,
+      "unique_groups_effective": 412,
+      "dedup_ratio": 0.9258,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 412
+    },
+    {
+      "family_id": "fam_gazetaesportiva.com",
+      "split": "reference_pool",
+      "raw_count": 1106,
+      "unique_groups_effective": 940,
+      "dedup_ratio": 0.8499,
+      "weak_positives_raw": 50,
+      "weak_positives_effective_groups": 38,
+      "weak_negatives_effective_groups": 902
+    },
+    {
+      "family_id": "fam_globo",
+      "split": "dev",
+      "raw_count": 1403,
+      "unique_groups_effective": 882,
+      "dedup_ratio": 0.6287,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 882
+    },
+    {
+      "family_id": "fam_goal.com",
+      "split": "reference_pool",
+      "raw_count": 344,
+      "unique_groups_effective": 300,
+      "dedup_ratio": 0.8721,
+      "weak_positives_raw": 41,
+      "weak_positives_effective_groups": 41,
+      "weak_negatives_effective_groups": 259
+    },
+    {
+      "family_id": "fam_ig.com.br",
+      "split": "reference_pool",
+      "raw_count": 390,
+      "unique_groups_effective": 332,
+      "dedup_ratio": 0.8513,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 332
+    },
+    {
+      "family_id": "fam_infomoney.com.br",
+      "split": "reference_pool",
+      "raw_count": 338,
+      "unique_groups_effective": 294,
+      "dedup_ratio": 0.8698,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 294
+    },
+    {
+      "family_id": "fam_itatiaia.com.br",
+      "split": "dev",
+      "raw_count": 394,
+      "unique_groups_effective": 376,
+      "dedup_ratio": 0.9543,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 376
+    },
+    {
+      "family_id": "fam_jogada10.com.br",
+      "split": "reference_pool",
+      "raw_count": 269,
+      "unique_groups_effective": 189,
+      "dedup_ratio": 0.7026,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 189
+    },
+    {
+      "family_id": "fam_kabum.com.br",
+      "split": "dev",
+      "raw_count": 359,
+      "unique_groups_effective": 334,
+      "dedup_ratio": 0.9304,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 334
+    },
+    {
+      "family_id": "fam_lakersbrasil.com",
+      "split": "reference_pool",
+      "raw_count": 49,
+      "unique_groups_effective": 49,
+      "dedup_ratio": 1.0,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 49
+    },
+    {
+      "family_id": "fam_lance.com.br",
+      "split": "dev",
+      "raw_count": 393,
+      "unique_groups_effective": 369,
+      "dedup_ratio": 0.9389,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 369
+    },
+    {
+      "family_id": "fam_legalbet.pt",
+      "split": "dev",
+      "raw_count": 170,
+      "unique_groups_effective": 155,
+      "dedup_ratio": 0.9118,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 155
+    },
+    {
+      "family_id": "fam_livescore.com",
+      "split": "dev",
+      "raw_count": 82,
+      "unique_groups_effective": 81,
+      "dedup_ratio": 0.9878,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 81
+    },
+    {
+      "family_id": "fam_medialivre",
+      "split": "dev",
+      "raw_count": 1742,
+      "unique_groups_effective": 807,
+      "dedup_ratio": 0.4633,
+      "weak_positives_raw": 3,
+      "weak_positives_effective_groups": 3,
+      "weak_negatives_effective_groups": 804
+    },
+    {
+      "family_id": "fam_metropoles.com",
+      "split": "dev",
+      "raw_count": 139,
+      "unique_groups_effective": 123,
+      "dedup_ratio": 0.8849,
+      "weak_positives_raw": 4,
+      "weak_positives_effective_groups": 4,
+      "weak_negatives_effective_groups": 119
+    },
+    {
+      "family_id": "fam_meutimao.com.br",
+      "split": "dev",
+      "raw_count": 814,
+      "unique_groups_effective": 665,
+      "dedup_ratio": 0.817,
+      "weak_positives_raw": 1,
+      "weak_positives_effective_groups": 1,
+      "weak_negatives_effective_groups": 664
+    },
+    {
+      "family_id": "fam_mightytips.com.br",
+      "split": "reference_pool",
+      "raw_count": 727,
+      "unique_groups_effective": 689,
+      "dedup_ratio": 0.9477,
+      "weak_positives_raw": 48,
+      "weak_positives_effective_groups": 47,
+      "weak_negatives_effective_groups": 644
+    },
+    {
+      "family_id": "fam_moneytimes.com.br",
+      "split": "dev",
+      "raw_count": 325,
+      "unique_groups_effective": 213,
+      "dedup_ratio": 0.6554,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 213
+    },
+    {
+      "family_id": "fam_netvasco.com.br",
+      "split": "dev",
+      "raw_count": 146,
+      "unique_groups_effective": 123,
+      "dedup_ratio": 0.8425,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 123
+    },
+    {
+      "family_id": "fam_nsctotal.com.br",
+      "split": "dev",
+      "raw_count": 322,
+      "unique_groups_effective": 262,
+      "dedup_ratio": 0.8137,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 262
+    },
+    {
+      "family_id": "fam_nubank.com.br",
+      "split": "dev",
+      "raw_count": 172,
+      "unique_groups_effective": 141,
+      "dedup_ratio": 0.8198,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 141
+    },
+    {
+      "family_id": "fam_observador.pt",
+      "split": "reference_pool",
+      "raw_count": 602,
+      "unique_groups_effective": 458,
+      "dedup_ratio": 0.7608,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 458
+    },
+    {
+      "family_id": "fam_oddsscanner.com",
+      "split": "dev",
+      "raw_count": 244,
+      "unique_groups_effective": 216,
+      "dedup_ratio": 0.8852,
+      "weak_positives_raw": 8,
+      "weak_positives_effective_groups": 8,
+      "weak_negatives_effective_groups": 208
+    },
+    {
+      "family_id": "fam_olhardigital.com.br",
+      "split": "dev",
+      "raw_count": 252,
+      "unique_groups_effective": 210,
+      "dedup_ratio": 0.8333,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 210
+    },
+    {
+      "family_id": "fam_onefootball.com",
+      "split": "reference_pool",
+      "raw_count": 170,
+      "unique_groups_effective": 165,
+      "dedup_ratio": 0.9706,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 165
+    },
+    {
+      "family_id": "fam_opovo.com.br",
+      "split": "dev",
+      "raw_count": 313,
+      "unique_groups_effective": 264,
+      "dedup_ratio": 0.8435,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 264
+    },
+    {
+      "family_id": "fam_placardefutebol.com.br",
+      "split": "dev",
+      "raw_count": 505,
+      "unique_groups_effective": 446,
+      "dedup_ratio": 0.8832,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 446
+    },
+    {
+      "family_id": "fam_poder360.com.br",
+      "split": "dev",
+      "raw_count": 558,
+      "unique_groups_effective": 338,
+      "dedup_ratio": 0.6057,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 338
+    },
+    {
+      "family_id": "fam_protipster.pt",
+      "split": "dev",
+      "raw_count": 388,
+      "unique_groups_effective": 322,
+      "dedup_ratio": 0.8299,
+      "weak_positives_raw": 24,
+      "weak_positives_effective_groups": 21,
+      "weak_negatives_effective_groups": 301
+    },
+    {
+      "family_id": "fam_publico.pt",
+      "split": "dev",
+      "raw_count": 816,
+      "unique_groups_effective": 574,
+      "dedup_ratio": 0.7034,
+      "weak_positives_raw": 1,
+      "weak_positives_effective_groups": 1,
+      "weak_negatives_effective_groups": 573
+    },
+    {
+      "family_id": "fam_r7.com",
+      "split": "dev",
+      "raw_count": 1113,
+      "unique_groups_effective": 752,
+      "dedup_ratio": 0.6757,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 752
+    },
+    {
+      "family_id": "fam_seucreditodigital.com.br",
+      "split": "dev",
+      "raw_count": 242,
+      "unique_groups_effective": 200,
+      "dedup_ratio": 0.8264,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 200
+    },
+    {
+      "family_id": "fam_sitedeapostas.com",
+      "split": "dev",
+      "raw_count": 331,
+      "unique_groups_effective": 287,
+      "dedup_ratio": 0.8671,
+      "weak_positives_raw": 61,
+      "weak_positives_effective_groups": 47,
+      "weak_negatives_effective_groups": 240
+    },
+    {
+      "family_id": "fam_sitesdeapostas.bet",
+      "split": "dev",
+      "raw_count": 89,
+      "unique_groups_effective": 74,
+      "dedup_ratio": 0.8315,
+      "weak_positives_raw": 6,
+      "weak_positives_effective_groups": 6,
+      "weak_negatives_effective_groups": 68
+    },
+    {
+      "family_id": "fam_somosfanaticos.fans",
+      "split": "dev",
+      "raw_count": 455,
+      "unique_groups_effective": 440,
+      "dedup_ratio": 0.967,
+      "weak_positives_raw": 2,
+      "weak_positives_effective_groups": 2,
+      "weak_negatives_effective_groups": 438
+    },
+    {
+      "family_id": "fam_sportytrader",
+      "split": "reference_pool",
+      "raw_count": 568,
+      "unique_groups_effective": 548,
+      "dedup_ratio": 0.9648,
+      "weak_positives_raw": 134,
+      "weak_positives_effective_groups": 119,
+      "weak_negatives_effective_groups": 430
+    },
+    {
+      "family_id": "fam_tecmundo.com.br",
+      "split": "dev",
+      "raw_count": 308,
+      "unique_groups_effective": 255,
+      "dedup_ratio": 0.8279,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 255
+    },
+    {
+      "family_id": "fam_tecnoblog.net",
+      "split": "dev",
+      "raw_count": 234,
+      "unique_groups_effective": 184,
+      "dedup_ratio": 0.7863,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 184
+    },
+    {
+      "family_id": "fam_terra.com.br",
+      "split": "dev",
+      "raw_count": 691,
+      "unique_groups_effective": 557,
+      "dedup_ratio": 0.8061,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 557
+    },
+    {
+      "family_id": "fam_topmidianews.com.br",
+      "split": "dev",
+      "raw_count": 173,
+      "unique_groups_effective": 139,
+      "dedup_ratio": 0.8035,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 139
+    },
+    {
+      "family_id": "fam_torcedores.com",
+      "split": "reference_pool",
+      "raw_count": 302,
+      "unique_groups_effective": 180,
+      "dedup_ratio": 0.596,
+      "weak_positives_raw": 17,
+      "weak_positives_effective_groups": 16,
+      "weak_negatives_effective_groups": 164
+    },
+    {
+      "family_id": "fam_trivela.com.br",
+      "split": "reference_pool",
+      "raw_count": 290,
+      "unique_groups_effective": 185,
+      "dedup_ratio": 0.6379,
+      "weak_positives_raw": 21,
+      "weak_positives_effective_groups": 21,
+      "weak_negatives_effective_groups": 164
+    },
+    {
+      "family_id": "fam_tudocelular.com",
+      "split": "dev",
+      "raw_count": 319,
+      "unique_groups_effective": 234,
+      "dedup_ratio": 0.7335,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 234
+    },
+    {
+      "family_id": "fam_ufms.br",
+      "split": "dev",
+      "raw_count": 570,
+      "unique_groups_effective": 383,
+      "dedup_ratio": 0.6719,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 383
+    },
+    {
+      "family_id": "fam_uol",
+      "split": "dev",
+      "raw_count": 1755,
+      "unique_groups_effective": 1398,
+      "dedup_ratio": 0.7966,
+      "weak_positives_raw": 0,
+      "weak_positives_effective_groups": 0,
+      "weak_negatives_effective_groups": 1398
+    },
+    {
+      "family_id": "fam_wincomparator.com",
+      "split": "dev",
+      "raw_count": 6,
+      "unique_groups_effective": 6,
+      "dedup_ratio": 1.0,
+      "weak_positives_raw": 1,
+      "weak_positives_effective_groups": 1,
+      "weak_negatives_effective_groups": 5
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "frozen_at_utc": "2026-11-21T01:13:28.086789+00:00",
+  "git_parent_commit": "504480ad7c27245e682847e2bdc7597c75e35c43",
+  "winner_mode": "M3",
+  "best_C": 10.0,
+  "frozen_threshold": 0.999978,
+  "n_dev_elements": 25844,
+  "n_dev_weak_positives": 515,
+  "vocabulary_size": 20000,
+  "parity": {
+    "n_real_dev": 150,
+    "n_extreme_synthetic": 7,
+    "checked": 157,
+    "featureMode": "M3",
+    "maxDiff": 1.0547118733938987e-15,
+    "textMismatches": 0,
+    "ngramMismatches": 0,
+    "decisionMismatches": 0
+  },
+  "hashes_sha256": {
+    "models/model.json": "9dc91b240a6b60bb05c9658acc0cae1ab1b358114b572766ec9a18bc319135b6",
+    "extension/src/default_model.json": "9dc91b240a6b60bb05c9658acc0cae1ab1b358114b572766ec9a18bc319135b6",
+    "models/model.pkl": "e3ae59c21f2630239ffcd54ae085d9ace52809da8ceefe6a665f65ca15593b38",
+    "models/model.schema.json": "25000b2cc657ec14b6140af8f6f38ded043dcc64be3090e00d639545ac039e93",
+    "data/splits/brand_split.json": "c83535df78f1542976dcc055c7cfab16e1c457b6f5d681209a86166050c70f36",
+    "PREREG_V2.md": "3a157165b76dead20531684f83b4da3739ce3d7cf8878d5c01d0f3fc888703ea",
+    "results/v2/cv_nested.json": "edb11d5f548ed647381777408bdda5ae00cba7f31d3b3ae3ea9f229ee84389fd",
+    "results/v2/t09_interpretability.json": "5751b38ba152cc7be8399f65237f5797afb2407be25ba01b680f4f59dcc7496e",
+    "train_data_canonical": "545447284f0336f7b79db1df0aa32b699e432cd1eb84b133f98c941c8e0ee119"
+  }
+}

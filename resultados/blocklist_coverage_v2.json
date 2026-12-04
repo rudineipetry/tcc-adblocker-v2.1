@@ -1,0 +1,60 @@
+{
+  "n_spa_bet_br_domains": 185,
+  "stevenblack": {
+    "source": "downloaded_and_cached",
+    "blocklist_total_entries": 5186,
+    "contains_apex_bet_br": false,
+    "spa_total": 185,
+    "exact_match_count": 0,
+    "exact_match_rate": 0.0,
+    "suffix_match_count": 0,
+    "suffix_match_rate": 0.0,
+    "suffix_only_examples": []
+  },
+  "hagezi": {
+    "source": "downloaded_and_cached",
+    "blocklist_total_entries": 105262,
+    "contains_apex_bet_br": true,
+    "spa_total": 185,
+    "exact_match_count": 0,
+    "exact_match_rate": 0.0,
+    "suffix_match_count": 185,
+    "suffix_match_rate": 1.0,
+    "suffix_only_examples": [
+      "1pra1.bet.br",
+      "1xbet.bet.br",
+      "4play.bet.br",
+      "4win.bet.br",
+      "55w.bet.br",
+      "5g.bet.br",
+      "6r.bet.br",
+      "6z.bet.br",
+      "7games.bet.br",
+      "7k.bet.br"
+    ]
+  },
+  "stevenblack_union_hagezi": {
+    "blocklist_total_entries": 109246,
+    "contains_apex_bet_br": true,
+    "spa_total": 185,
+    "exact_match_count": 0,
+    "exact_match_rate": 0.0,
+    "suffix_match_count": 185,
+    "suffix_match_rate": 1.0,
+    "suffix_only_examples": [
+      "1pra1.bet.br",
+      "1xbet.bet.br",
+      "4play.bet.br",
+      "4win.bet.br",
+      "55w.bet.br",
+      "5g.bet.br",
+      "6r.bet.br",
+      "6z.bet.br",
+      "7games.bet.br",
+      "7k.bet.br"
+    ]
+  },
+  "overlap_stevenblack_and_hagezi": 1202,
+  "v1_domain_list_summary_ref": null,
+  "limitations": []
+}

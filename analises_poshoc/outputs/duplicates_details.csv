@@ -1,0 +1,28 @@
+group_type,group_key,group_size,has_label_conflict,id,page_domain,stratum,label_r1,label_r2,label_consensus,b2_pred,b5_pred,b4_prob,visible_text,dest_host,dest_path
+near_dup_group_id,2e775a79db4e438c,4,0,V2_067,ig.com.br,neutral_triage,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,2e775a79db4e438c,4,0,V2_079,ig.com.br,neutral_triage,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,2e775a79db4e438c,4,0,V2_218,ig.com.br,neutral_triage,0,0,0,0,0,0.00076,,,/recaptcha/api2/aframe
+near_dup_group_id,2e775a79db4e438c,4,0,V2_231,ig.com.br,neutral_triage,0,0,0,0,0,0.00076,,,
+near_dup_group_id,1b647838b0733b7f,3,0,V2_092,sportytrader.pt,neutral_triage,1,1,1,0,1,0.000236,REGISTE-SE!,www.sportytrader.pt,/book/placard/common
+near_dup_group_id,1b647838b0733b7f,3,0,V2_103,sportytrader.pt,neutral_triage,1,1,1,0,1,0.000236,REGISTE-SE!,www.sportytrader.pt,/book/bwin/common
+near_dup_group_id,1b647838b0733b7f,3,0,V2_137,sportytrader.pt,random,1,1,1,0,1,0.000236,REGISTE-SE!,www.sportytrader.pt,/book/betano/common
+near_dup_group_id,3a9f89d767b89169,3,1,V2_005,infomoney.com.br,neutral_triage,1,0,1,0,0,0.00076,,,
+near_dup_group_id,3a9f89d767b89169,3,1,V2_090,infomoney.com.br,random,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,3a9f89d767b89169,3,1,V2_177,infomoney.com.br,neutral_triage,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,89c774141344cd52,3,1,V2_006,observador.pt,neutral_triage,0,0,0,0,0,0.00076,,www.youtube.com,/user/observadorontime/
+near_dup_group_id,89c774141344cd52,3,1,V2_014,observador.pt,neutral_triage,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,89c774141344cd52,3,1,V2_206,observador.pt,neutral_triage,1,0,1,0,0,0.00076,,instagram.com,/observador/
+near_dup_group_id,3df5d0c8c55e22c6,2,0,V2_016,exame.com,neutral_triage,0,0,0,0,0,0.00076,,,
+near_dup_group_id,3df5d0c8c55e22c6,2,0,V2_160,exame.com,neutral_triage,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,67d015c63aff7814,2,1,V2_121,gazetaesportiva.com,neutral_triage,0,0,0,0,0,0.001312,https://jogadoresanonimos.com.br/,jogadoresanonimos.com.br,/
+near_dup_group_id,67d015c63aff7814,2,1,V2_223,gazetaesportiva.com,neutral_triage,1,1,1,0,0,0.001312,https://jogadoresanonimos.com.br/,jogadoresanonimos.com.br,/
+near_dup_group_id,7697515428867f6f,2,0,V2_063,ig.com.br,neutral_triage,0,0,0,0,0,0.001422,"+Sites, Blogs e Colunas",ultimosegundo.ig.com.br,/colunas/
+near_dup_group_id,7697515428867f6f,2,0,V2_107,ig.com.br,neutral_triage,0,0,0,0,0,0.001422,"+Sites, Blogs e Colunas",esporte.ig.com.br,/colunas/
+near_dup_group_id,854a345a1160a0c9,2,0,V2_054,gazetadopovo.com.br,neutral_triage,0,0,0,0,0,0.00076,,,blank
+near_dup_group_id,854a345a1160a0c9,2,0,V2_291,gazetadopovo.com.br,neutral_triage,0,0,0,0,0,0.00076,,,
+near_dup_group_id,98ec314b7da8a10f,2,0,V2_100,ig.com.br,neutral_triage,0,0,0,0,0,0.001281,Universo PSN,universopsn.ig.com.br,/
+near_dup_group_id,98ec314b7da8a10f,2,0,V2_281,ig.com.br,neutral_triage,0,0,0,0,0,0.001281,Universo PSN,universopsn.ig.com.br,/
+near_dup_group_id,b73fd8b85e999186,2,0,V2_077,gazetaesportiva.com,random,1,1,1,0,0,0.995595,Bônus Novibet,www.gazetaesportiva.com,/apostas/novibet/bonus
+near_dup_group_id,b73fd8b85e999186,2,0,V2_169,gazetaesportiva.com,random,1,1,1,0,0,0.995595,Bônus Novibet,www.gazetaesportiva.com,/apostas/novibet/bonus
+near_dup_group_id,fab1d38f01f8dfef,2,0,V2_102,exame.com,neutral_triage,0,0,0,0,0,0.001996,Casual,exame.com,/newsletters/
+near_dup_group_id,fab1d38f01f8dfef,2,0,V2_198,exame.com,neutral_triage,0,0,0,0,0,0.001996,Casual,exame.com,/casual/

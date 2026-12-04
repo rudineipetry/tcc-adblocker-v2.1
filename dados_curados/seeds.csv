@@ -1,0 +1,84 @@
+domain,category,language,notes,include_reason,url
+g1.globo.com,noticias,pt-BR,Portal jornalístico geral,Negativos difíceis em noticiário sobre economia/apostas,https://g1.globo.com/
+ge.globo.com,esportes,pt-BR,Portal esportivo nacional,Alta afinidade temática com apostas esportivas,https://ge.globo.com/
+uol.com.br,portal,pt-BR,Portal geral e notícias,Cobertura ampla de publicidade e editoria,https://uol.com.br/
+lance.com.br,esportes,pt-BR,Portal esportivo,Alta presença histórica de campanhas esportivas e negativos difíceis,https://lance.com.br/
+terra.com.br,portal,pt-BR,Portal de notícias e entretenimento,Negativos variados e anúncios display,https://terra.com.br/
+folha.uol.com.br,noticias,pt-BR,Jornal nacional,Negativos difíceis em reportagens sobre regulação das bets,https://folha.uol.com.br/
+estadao.com.br,noticias,pt-BR,Jornal nacional,Negativos difíceis e cobertura política/econômica (respeitar robots.txt),https://estadao.com.br/
+gazetaesportiva.com,esportes,pt-BR,Portal esportivo,Conteúdo editorial esportivo e potenciais patrocinadores,https://gazetaesportiva.com/
+band.uol.com.br,noticias_esportes,pt-BR,Portal de TV e esportes,Cobertura esportiva em português do Brasil (respeitar robots.txt),https://band.uol.com.br/
+cnnbrasil.com.br,noticias,pt-BR,Portal jornalístico,Reportagens sobre MP 1.394/2026 e regulação,https://cnnbrasil.com.br/
+espn.com.br,esportes,pt-BR,Portal esportivo,Cobertura esportiva nacional e internacional,https://www.espn.com.br/
+goal.com,esportes,pt-BR,Portal futebolístico,Seção brasileira e negativos difíceis de futebol/apostas,https://www.goal.com/br/apostas
+trivela.com.br,esportes,pt-BR,Portal futebolístico editorial,Auditado para sobrebloqueio em listas abertas (HaGeZi) e negativos difíceis,https://trivela.com.br/apostas/
+meutimao.com.br,esportes_clube,pt-BR,Portal de clube esportivo,Cobertura esportiva de torcida e editoriais,https://www.meutimao.com.br/
+netvasco.com.br,esportes_clube,pt-BR,Portal de clube esportivo,Cobertura esportiva de torcida,https://www.netvasco.com.br/
+jogada10.com.br,esportes,pt-BR,Portal esportivo e palpites,Editoria de palpites esportivos em PT-BR,https://www.jogada10.com.br/palpites/
+futebolinterior.com.br,esportes,pt-BR,Portal futebolístico nacional,Cobertura de campeonatos nacionais e estaduais,https://www.futebolinterior.com.br/
+br.bolavip.com,esportes,pt-BR,Portal esportivo,Notícias de futebol e seção de apostas,https://br.bolavip.com/apostas
+torcedores.com,esportes,pt-BR,Portal esportivo,Seção de apostas com avisos regulatórios pós-MP 1.394,https://www.torcedores.com/apostas
+placardefutebol.com.br,esportes,pt-BR,Agregador de placares,Placar ao vivo e navegação esportiva legítima,https://www.placardefutebol.com.br/
+esportelandia.com.br,esportes,pt-BR,Portal esportivo,Notícias e artigos informativos de esportes,https://www.esportelandia.com.br/
+flashscore.com.br,esportes,pt-BR,Placar ao vivo nacional,Auditado para sobrebloqueio em listas abertas (HaGeZi),https://www.flashscore.com.br/
+flashscore.pt,esportes,pt-PT,Placar ao vivo lusófono,Navegação esportiva e links de bônus em PT,https://www.flashscore.pt/
+livescore.com,esportes,pt-PT,Placar ao vivo em português,Negativos de placar e notícias esportivas,https://www.livescore.com/pt/
+onefootball.com,esportes,pt-BR,Portal de futebol em PT-BR,Notícias e análises de partidas,https://onefootball.com/pt-br
+abola.pt,esportes,pt-PT,Jornal desportivo em português,Notícias desportivas e referências a ligas patrocinadas,https://www.abola.pt/
+somosfanaticos.fans,esportes,pt-BR,Portal futebolístico,Notícias de mercado da bola em PT-BR,https://www.somosfanaticos.fans/br
+dust2.com.br,esports,pt-BR,Portal de e-sports CS,Cobertura de torneios e apostas em e-sports,https://www.dust2.com.br/
+lakersbrasil.com,esportes,pt-BR,Portal esportivo NBA,Notícias esportivas segmentadas,https://lakersbrasil.com/
+futebol.com,esportes,pt-BR,Portal esportivo,Estatísticas e resultados de futebol,https://www.futebol.com/
+itatiaia.com.br,noticias_esportes,pt-BR,Rádio e portal jornalístico,Noticiário esportivo e regional de MG,https://www.itatiaia.com.br/
+r7.com,portal,pt-BR,Portal nacional de notícias e esportes,Cobertura esportiva e notícias gerais,https://www.r7.com/esportes
+ig.com.br,portal,pt-BR,Portal nacional de notícias e esportes,Cobertura esportiva e entretenimento,https://www.ig.com.br/esporte/
+metropoles.com,noticias,pt-BR,Portal nacional,Seção editorial de apostas e códigos promocionais,https://www.metropoles.com/apostas
+correiobraziliense.com.br,noticias,pt-BR,Jornal nacional,Notícias econômicas e jurídicas sobre apostas,https://www.correiobraziliense.com.br/
+em.com.br,noticias,pt-BR,Jornal Estado de Minas,Notícias gerais e esportivas,https://www.em.com.br/
+opovo.com.br,noticias,pt-BR,Jornal O Povo,Notícias regionais e esportivas do CE,https://www.opovo.com.br/
+diariodonordeste.verdesmares.com.br,noticias,pt-BR,Jornal Diário do Nordeste,Notícias regionais e esportes,https://diariodonordeste.verdesmares.com.br/
+nsctotal.com.br,noticias,pt-BR,Portal regional SC,Notícias gerais e esportes,https://www.nsctotal.com.br/
+poder360.com.br,noticias,pt-BR,Jornalismo político e econômico,Negativos difíceis sobre regulação e tributação de bets,https://www.poder360.com.br/
+gazetadopovo.com.br,noticias,pt-BR,Jornal nacional,Negativos difíceis sobre MP 1.394/2026 e legislação,https://www.gazetadopovo.com.br/apostas/
+campograndenews.com.br,noticias_regional,pt-BR,Portal regional Campo Grande/MS,Noticiário local de Mato Grosso do Sul,https://www.campograndenews.com.br/
+correiodoestado.com.br,noticias_regional,pt-BR,Jornal regional MS,Noticiário local de Mato Grosso do Sul,https://correiodoestado.com.br/
+douradosnews.com.br,noticias_regional,pt-BR,Portal regional Dourados/MS,Noticiário estadual de Mato Grosso do Sul,https://www.douradosnews.com.br/
+topmidianews.com.br,noticias_regional,pt-BR,Portal regional MS,Noticiário local de Campo Grande/MS,https://www.topmidianews.com.br/
+observador.pt,noticias,pt-PT,Jornal português,Noticiário desportivo e negativos com termo bónus,https://observador.pt/seccao/desporto/
+publico.pt,noticias,pt-PT,Jornal português,Jornalismo geral em língua portuguesa,https://www.publico.pt/
+jn.pt,noticias,pt-PT,Jornal de Notícias,Jornalismo geral e desporto em português,https://www.jn.pt/
+tecmundo.com.br,tecnologia,pt-BR,Portal de tecnologia,Negativos de tecnologia e promoções não-apostas,https://www.tecmundo.com.br/
+olhardigital.com.br,tecnologia,pt-BR,Portal de tecnologia,Notícias de tecnologia e segurança digital,https://olhardigital.com.br/
+canaltech.com.br,tecnologia,pt-BR,Portal de tecnologia,Ofertas tech legítimas e notícias,https://canaltech.com.br/
+tecnoblog.net,tecnologia,pt-BR,Portal de tecnologia,Notícias sobre regulação digital e tecnologia,https://tecnoblog.net/
+tudocelular.com,tecnologia,pt-BR,Portal de dispositivos,Ofertas legítimas de varejo eletrônico,https://www.tudocelular.com/
+infomoney.com.br,economia,pt-BR,Portal financeiro,Negativos difíceis com bônus/Pix/investimentos,https://www.infomoney.com.br/
+exame.com,economia,pt-BR,Portal de negócios,Cobertura econômica e corporativa,https://exame.com/
+moneytimes.com.br,economia,pt-BR,Portal financeiro,Notícias financeiras e mercado de ações,https://www.moneytimes.com.br/
+seucreditodigital.com.br,economia,pt-BR,Portal de finanças pessoais,Negativos difíceis com Pix/bônus/cartões/cashback,https://seucreditodigital.com.br/
+nubank.com.br,financas,pt-BR,Instituição financeira,Negativos difíceis de banco digital e Pix,https://www.nubank.com.br/
+kabum.com.br,varejo,pt-BR,Comércio eletrônico tech,Negativos difíceis de varejo com descontos e Pix,https://www.kabum.com.br/
+ufms.br,educacao,pt-BR,Universidade pública MS,Conteúdo institucional acadêmico em MS,https://www.ufms.br/
+academiadasapostas.com,comparador_apostas,pt-PT,Comunidade de prognósticos em português,Contém anúncios reais de afiliação (bet365affiliates/solverde/r/),https://www.academiadasapostas.com/promotions/reviews
+sportytrader.com,comparador_apostas,pt-BR,Portal de prognósticos em PT-BR,Cards e links de casas de apostas e códigos promocionais,https://www.sportytrader.com/br/casas-de-apostas/
+sportytrader.pt,comparador_apostas,pt-PT,Portal de prognósticos em PT,Cards promocionais e bónus de casas de apostas,https://www.sportytrader.pt/
+apostalegal.pt,comparador_apostas,pt-PT,Comparador de casas de apostas,Links afiliados /ir/ com rel=sponsored e CTAs promocionais,https://www.apostalegal.pt/
+protipster.pt,comparador_apostas,pt-PT,Portal de prognósticos e odds,Cards promocionais BRL/EUR com links /affiliate/ e Apostar Agora,https://www.protipster.pt/
+apostaganha.com,comparador_apostas,pt-PT,Comunidade de apostas em PT,Links /ir/ e códigos promocionais,https://www.apostaganha.com/
+mightytips.com.br,comparador_apostas,pt-BR,Guia de apostas em PT-BR,Cards de bônus de apostas e casas de apostas,https://www.mightytips.com.br/casas-de-apostas/
+oddsscanner.com,comparador_apostas,pt-BR,Comparador de odds e casas em PT-BR,Links e cards promocionais de bônus e cassino,https://www.oddsscanner.com/br/
+codigosbonus.com,comparador_apostas,pt-PT,Agregador de códigos de bônus,Links promocionais de códigos de apostas e cassino,https://www.codigosbonus.com/
+footballpredictions.net,comparador_apostas,pt-PT,Prognósticos de futebol em PT,Banners e cards /visit-offer/ com Betano e Aposte já,https://www.footballpredictions.net/pt/
+clubedaposta.com,comparador_apostas,pt-BR,Portal educativo e reviews em PT-BR,Reviews de casas de apostas e cursos (sobrebloqueado na HaGeZi),https://www.clubedaposta.com/casas-de-apostas/
+sitedeapostas.com,comparador_apostas,pt-BR,Portal de análises de apostas em PT-BR,Notícias pós-MP 1.394 e fichas de operadoras,https://www.sitedeapostas.com/
+sitesdeapostas.bet,comparador_apostas,pt-BR,Portal comparador de apostas,Listagens e cards de operadoras em PT-BR,https://www.sitesdeapostas.bet/
+wincomparator.com,comparador_apostas,pt-BR,Comparador de odds em PT-BR,Links de bônus e comparativo esportivo,https://www.wincomparator.com/pt-br/casas-de-apostas/
+record.pt,esportes,pt-PT,Jornal desportivo português,Cobertura desportiva em português e potenciais patrocínios,https://www.record.pt/
+legalbet.pt,comparador_apostas,pt-PT,Comparador de casas legais em PT,Rankings de casas de apostas e links de afiliados,https://legalbet.pt/
+aposta.pt,comparador_apostas,pt-PT,Guia português de apostas,Análises de casas de apostas e promoções,https://aposta.pt/
+apostasonline.pt,comparador_apostas,pt-PT,Portal de apostas em PT,Cards promocionais e bónus de boas-vindas,https://apostasonline.pt/
+apostas.com,comparador_apostas,pt-PT,Portal comparador de apostas,Banners e links de casas de apostas online,https://www.apostas.com/
+futebol365.pt,esportes,pt-PT,Portal de estatísticas de futebol,Placar e notícias desportivas em português,https://futebol365.pt/
+dn.pt,noticias,pt-PT,Diário de Notícias PT,Jornalismo geral em língua portuguesa,https://www.dn.pt/
+cmjornal.pt,noticias,pt-PT,Correio da Manhã PT,Noticiário geral e desportivo em português,https://www.cmjornal.pt/
+apostalegal.com,comparador_apostas,pt-PT,Comparador internacional em PT,Reviews de casas de apostas e links afiliados,https://apostalegal.com/
